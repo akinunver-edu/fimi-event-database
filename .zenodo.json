@@ -1,0 +1,17 @@
+{
+  "title": "The DE-CONSPIRATOR FIMI Attribution Event Dataset, release v2.4.3",
+  "description": "Public Deliverable D4.2 of the Horizon Europe DE-CONSPIRATOR project (Grant Agreement No. 101132671). Contains a frozen CSV of 3,131 documentary rows representing 3,029 attributed incidents, a registries workbook, codebook and report, reproducibility scripts, and the interactive attribution explorer. Records trace institutional attributions and should not be interpreted as verified or exhaustive measurements of FIMI occurrence.",
+  "upload_type": "dataset",
+  "publication_date": "2026-09-30",
+  "version": "2.4.3",
+  "creators": [
+    {"name": "DE-CONSPIRATOR Consortium"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["FIMI", "disinformation", "attribution", "event data", "Horizon Europe", "computational social science"],
+  "related_identifiers": [
+    {"identifier": "10.3030/101132671", "relation": "isSupplementTo", "scheme": "doi"}
+  ],
+  "notes": "Project DOI, not a dataset DOI. Third-party quoted evidence remains subject to the rights of its publishers."
+}

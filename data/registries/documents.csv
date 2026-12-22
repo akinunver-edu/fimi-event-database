@@ -1,0 +1,535 @@
+document_id,source_identity,institution_named,publication_year,document_type,rows,incidents
+ACSC_2023_AnnualCyberThreat2223_Report,Australian Signals Directorate,Australian Signals Directorate,2023,Report,1,1
+ACSC_2025_AnnualCyberThreat2425_Report,Australian Signals Directorate,Australian Signals Directorate,2025,Report,1,1
+ADACIO_2024_TechnocraticEnforcers_Report,ADAC.io,ADAC.io,2024,Report,2,2
+ADACIO_2025_OpenSourceInvestigations_Report,ADAC.io,ADACIO,2025,Report,6,6
+ADACIO_2026_FIMIAttribution_Report,ADAC.io,ADAC.io,2026,Report,3,3
+ADACIO_2026_TheDevelopmentDISARMRedFramework_Report,ADAC.io,ADACIO,2026,Report,1,1
+ADMO_2024_RussiaFIMI_Report,Adria Digital Media Observatory,Adria Digital Media Observatory,2024,Report,5,5
+AIVD_2015_AnnualReport2015_Report,General Intelligence and Security Service,AIVD,2015,Report,2,2
+AIVD_2016_AnnualReport2016_Report,General Intelligence and Security Service,AIVD,2016,Report,1,1
+AIVD_2017_AnnualReport2017_Report,General Intelligence and Security Service,General Intelligence and Security Service (AIVD),2017,Report,1,1
+AIVD_2019_AnnualReport2019_Report,General Intelligence and Security Service,General Intelligence and Security Service (AIVD),2019,Report,2,2
+AIVD_2020_AnnualReport2020_Report,General Intelligence and Security Service,AIVD,2020,Report,3,3
+AIVD_2021_AnnualReport2021_Report,General Intelligence and Security Service,AIVD,2021,Report,1,1
+AIVD_2022_AnnualReport2022_Report,General Intelligence and Security Service,AIVD,2022,Report,1,1
+AIVD_2023_AnnualReport2023_Report,General Intelligence and Security Service,General Intelligence and Security Service (AIVD),2023,Report,4,4
+AIVD_2024_AnnualReport2024_Report,General Intelligence and Security Service,AIVD,2024,Report,4,4
+AIVD_2025_ThreatAsst2025_Report,General Intelligence and Security Service,AIVD,2024,Report,8,7
+AIVD_2026_CybersecurityAdvisory_Report,MIVD | AIVD,MIVD | AIVD,2026,Report,1,1
+ANSSI_2021_CyberThreatLandscape_Report,French Cybersecurity Agency,ANSSI,2021,Report,1,1
+ANSSI_2023_CyberThreatLandscape_Report,French Cybersecurity Agency,ANSSI,2023,Report,2,2
+ANSSI_2024_CyberThreatLandscape_Report,French Cybersecurity Agency,ANSSI,2024,Report,3,3
+ANSSI_2025_CyberThreatLandscape_Report,French Cybersecurity Agency,ANSSI,2025,Report,1,1
+ANSSI_2025_RussiaGRUTarget_Report,French Cybersecurity Agency,French Cybersecurity Agency (ANSSI),2025,Report,1,1
+ASD_2024_LaundromatPaper_Report,Alliance for Securing Democracy,Alliance for Securing Democracy at the German Marshall Fund of the United States,2024,Report,8,8
+ASD_2025_StatesForeignInfoOperations_Report,Alliance for Securing Democracy,Alliance for Securing Democracy (GMF),2025,Report,49,49
+ASIO_2024_AnnualReport2324_Report,Australian Security Intelligence Organisation,Australian Security Intelligence Organisation (ASIO),2024,Report,1,1
+BECID_2023_DisinfoTrendsBaltics_Reports,BECID,BECID,2023,Report,2,2
+BECID_2023_RussianPropagandaLatvia_Report,BECID,BECID,2023,Report,3,3
+BECID_2023_TelegramPropaganda_Report,BECID,BECID,2023,Report,1,0
+BECID_2023_TrollFarmsLatvia_Report,BECID,BECID,2023,Report,1,1
+BECID_2024_ProKremlinBots_Report,BECID,BECID,2024,Report,1,1
+BECID_2024_RussianTrolls_Report,BECID,BECID,2024,Report,2,2
+BECID_2024_WarFearBaltics_Report,BECID,BECID,2024,Report,2,1
+BECID_2024_WomenChildrenDisinfo_Report,Delfi Lithuania,Delfi Lithuania,2024,Report,3,3
+BECID_2024_Year2Report_Report,BECID,BECID,2024,Report,2,2
+BECID_2025_AutumnQuarterlyBrief_Brief,BECID,BECID,2025,Brief,2,2
+BECID_2025_BalticDisinfoTrends_Report,BECID,BECID,2025,Report,9,7
+BECID_2025_KremlinBackedCampaign_Report,BECID,BECID – Baltic Engagement Centre for Combating Information Disorders,2025,Report,1,1
+BECID_2025_KremlinPropaganda_Report,BECID,BECID,2025,Report,3,3
+BECID_2025_RusDisinfoGeo_Report,BECID,BECID – Baltic Engagement Centre for Combating Information Disorders,2025,Report,1,1
+BECID_2025_SummerQuarterlyBrief_Brief,BECID,BECID,2025,Brief,3,3
+BECID_2026_RUSPropaganda_Report,BECID,BECID – Baltic Engagement Centre for Combating Information Disorders,2026,Report,1,1
+BFV_2025_Advisory_Report,Bundesamt für Verfassungsschutz,German Federal Office for the Protection of the Constitution,2025,Report,2,2
+BFV_2025_CyberInsight_Report,Bundesamt für Verfassungsschutz,Bundesamt für Verfassungsschutz,2025,Report,2,2
+BFV_2026_Cyberangriffe_Report,Bundesamt für Verfassungsschutz,Bundesamt für Verfassungsschutz (BfV),2026,Report,1,1
+BIS_2014_SecuityInfoService2014_Report,Security Information Service,BIS,2014,Report,1,1
+BIS_2015_SecurityInfoService2015_Report,Security Information Service,BIS,2015,Report,3,3
+BIS_2016_SecurityInfoService2016_Report,Security Information Service,BIS,2016,Report,1,1
+BIS_2017_SecurityInfoService2017_Report,Security Information Service,BIS,2017,Report,1,1
+BIS_2018_SecurityInfoService2018_Report,Security Information Service,BIS,2018,Report,2,2
+BIS_2019_SecurityInfoService2019_Report,Security Information Service,Security Information Service (BIS),2019,Report,2,2
+BIS_2020_SecurityInfoService2020_Report,Security Information Service,BIS,2020,Report,2,2
+BIS_2023_SecurityInfoService2023_Report,Security Information Service,Security Information Service (BIS),2023,Report,6,5
+BIS_2024_SecurityInfoService_Report,Security Information Service,BIS,2024,Report,4,4
+BROD_2025_DistortedRealities_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,7,6
+BROD_2025_GLOBSECTrends_Report,GLOBSEC,GLOBSEC,2025,Report,2,1
+BROD_2025_PravdaWeb_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,4,4
+CCB_2026_CyberThreatLandscape_Report,CCB,CCB,2026,Report,5,5
+CEDMO_2022_ChinaInfluence_Report,CEDMO,CEDMO,2022,Report,2,2
+CEDMO_2022_ChinaPropaganda_Report,Association for International Affairs,Association for International Affairs (AMO),2020,Report,3,3
+CEDMO_2023_PerceptionDisinfoSlovakia_Report,CEDMO,CEDMO,2023,Report,3,3
+CEDMO_2025_Output_Report,European Digital Media Observatory,European Digital Media Observatory (EDMO),2025,Report,3,3
+CEDMO_2025_PravdaNetwork_Report,CEDMO/GLOBSEC,CEDMO/GLOBSEC,2025,Report,2,2
+CISA_2016_RussianMalicious_Report,Department of Homeland Security,Department of Homeland Security and Federal Bureau of Investigation,2016,Report,2,2
+CISA_2020_NorthKoreanAPT_Report,Cybersecurity and Infrastructure Security Agency,CISA,2020,Report,1,1
+CISA_2021_AnalysisNorthKoreaCryptocurrency_Report,"FBI, CISA, and Treasury","FBI, CISA, and Treasury",2021,Report,1,1
+CISA_2022_CyberOperations_Report,Federal Bureau of Investigation,Federal Bureau of Investigation (FBI) and Cybersecurity and Infrastructure Security Agency (CISA),2022,Report,1,1
+CISA_2022_MitigatingRussianCyberThreats_Report,CISA | FBI | NSA,CISA | FBI | NSA,2022,Report,1,1
+CISA_2022_RussianStateSponsoredCyberThreats_Reports,Cybersecurity and Infrastructure Security Agency,CISA,2022,Report,1,1
+CISA_2023_AffiliatedCyberActorsExploit_Report,Cybersecurity and Infrastructure Security Agency,Cybersecurity and Infrastructure Security Agency,2023,Report,2,2
+CISA_2023_RussianFSBCyberActor_Report,National Cyber Security Centre,UK National Cyber Security Centre (NCSC),2023,Report,1,1
+CISA_2024_ForeignThreatActors_Report,FBI and CISA,FBI and CISA,2024,Report,1,1
+CISA_2024_RansomwareAttacks_Report,FBI | CISA | DC3,FBI | CISA | DC3,2024,Report,1,1
+CISA_2024_RussianMilitaryCyberActors_Report,"FBI, CISA, NSA et al.","FBI, CISA, NSA et al.",2024,Report,1,1
+CISA_2025_IranianCyberActorsTargetNetworks_Report,Cybersecurity and Infrastructure Security Agency,Cybersecurity and Infrastructure Security Agency (CISA),2025,Report,1,1
+CISA_2025_RussiaHacktivistsAttacks_Report,Cybersecurity and Infrastructure Security Agency,Cybersecurity and Infrastructure Security Agency (CISA),2025,Report,3,3
+CSCIS_2025_ChurchasWeapon_Report,Center for Strategic Communication and Information Security,Center for Strategic Communications and Information Security,2025,Report,2,2
+CSCIS_2025_MythofRussianPropaganda_Report,Center for Strategic Communication and Information Security,Center for Strategic Communications and Information Security (CSCIS),2025,Report,22,22
+CSD_2020_KremliPlaybookEU_Report,Center for the Study of Democracy,Center for the Study of Democracy,2020,Report,3,3
+CSD_2021_CounteringMediaInf_Report,Center for the Study of Democracy,Center for the Study of Democracy,2021,Report,10,10
+CSD_2021_ElectionsDisinfo_Report,Center for the Study of Democracy,Center for the Study of Democracy,2021,Report,1,1
+CSD_2021_MediaCapture_Report,Center for the Study of Democracy,Center for the Study of Democracy,2021,Report,25,25
+CSD_2021_ParliamentDisinfo_Report,Center for the Study of Democracy,Center for the Study of Democracy,2021,Report,2,2
+CSD_2021_ProofMedia_Report,Center for the Study of Democracy,Center for the Study of Democracy,2021,Report,1,1
+CSD_2022_CounteringHybridThreatsBG_Report,Center for the Study of Democracy,Center for the Study of Democracy,2022,Report,1,1
+CSD_2022_DisinfoGuide_Report,Center for the Study of Democracy,Center for the Study of Democracy,2022,Report,3,3
+CSD_2023_CapacityFramework_Report,Center for the Study of Democracy,Center for the Study of Democracy,2023,Report,1,1
+CSD_2023_CounteringHybridWarfare_Report,Center for the Study of Democracy,Center for the Study of Democracy,2023,Report,2,2
+CSD_2023_DisinfoSouthEastEU_Report,Center for the Study of Democracy,Center for the Study of Democracy,2023,Report,8,8
+CSD_2023_DisinformationStorm_Report,Center for the Study of Democracy,Center for the Study of Democracy,2023,Report,5,5
+CSD_2023_FinancialFlows_Report,Center for the Study of Democracy,Center for the Study of Democracy,2023,Report,1,1
+CSD_2023_GreenDeal_Report,Center for the Study of Democracy,Center for the Study of Democracy,2023,Report,1,1
+CSD_2023_HybridThreatsBlackSea_Report,Center for the Study of Democracy,Center for the Study of Democracy,2023,Report,1,1
+CSD_2024_KremlinInfluenceLatinAmerica_Report,Center for the Study of Democracy,Center for the Study of Democracy,2024,Report,1,1
+CSD_2024_KremlinPlaybookLatinAmerica_Report,Center for a New American Security,Center for a New American Security,2024,Report,5,4
+CSD_2024_NetworksofPower_Report,Center for the Study of Democracy,Center for the Study of Democracy,2024,Report,8,8
+CSD_2024_OperationDisinformation_Report,Center for the Study of Democracy,Center for the Study of Democracy,2024,Report,4,4
+CSD_2024_RefugeeDisinfo_Report,Center for the Study of Democracy,Center for the Study of Democracy,2024,Report,2,2
+CSD_2024_UkrRefugeeDisinfo_Report,Center for the Study of Democracy,Center for the Study of Democracy,2024,Report,2,2
+CSD_2025_AuthoritarianShadows_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,2,2
+CSD_2025_CountryReportBulgaria_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,4,4
+CSD_2025_CountryReportGeorgia_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,1,1
+CSD_2025_CountryReportUkraine_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,5,5
+CSD_2025_DistortedRealities_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,7,4
+CSD_2025_FracturedMirror_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,4,4
+CSD_2025_ShadowFusions_Report,Centre for Strategic Dialogue,Centre for Strategic Dialogue,2025,Report,4,4
+CSD_2025_UnravelingInfluence_Report,,,2025,Report,2,2
+CSD_2025_WebsofDeceit_Report,Center for the Study of Democracy,Center for the Study of Democracy,2025,Report,11,11
+CSD_2026_DefendingVote_Report,Center for the Study of Democracy,Center for the Study of Democracy,2026,Report,2,2
+CSD_2026_ShadowAlliances_Report,Center for the Study of Democracy,Center for the Study of Democracy,2026,Report,5,5
+CSE_2022_AnnualReport2122_Report,Communications Security Establishment,Communications Security Establishment,2022,Report,1,1
+CSE_2023_AnnualReport2223_Report,Communications Security Establishment,Communications Security Establishment,2023,Report,2,2
+CSE_2025_AnnualReport2425_Report,Communications Security Establishment,Communications Security Establishment Canada,2025,Report,1,1
+Chatham_2016_RussiaNewTools_ResearchPaper,Chatham House,Chatham House,2016,ResearchPaper,15,15
+Chatham_2018_CivilSocietyUnderRussiaThreat _ResearchPaper,Chatham House,Chatham House,2018,ResearchPaper,3,3
+Chatham_2019_AIDrivenPersonalization_ResearchPaper,Chatham House,Chatham House,2019,ResearchPaper,1,1
+Chatham_2019_EUUSTacklingDisinformation_ResearchPaper,Chatham House,Chatham House,2019,ResearchPaper,7,7
+Chatham_2019_OnlineDisinfoHumanRights_ResearchPaper,Chatham House,Chatham House,2019,ResearchPaper,6,6
+Chatham_2021_CovidTrendsTechnology_ResearchPaper,Chatham House,Chatham House,2021,ResearchPaper,7,7
+Chatham_2021_FrenchGermanApproachesRussia_ResearchPaper,Chatham House,Chatham House,2021,ResearchPaper,2,2
+Chatham_2021_MythsMisconceptionsRussia_Report,Chatham House,Chatham House,2021,Report,7,7
+Chatham_2021_UkrainesMediaSector_ResearchPaper,Chatham House,Chatham House,2021,ResearchPaper,1,1
+Chatham_2023_RussianCyberInfoWarfare_ResearchPaper,Chatham House,Chatham House,2023,ResearchPaper,7,7
+Chatham_2024_GenderedHateSpeech_ResearchPaper,Chatham House,Chatham House,2024,ResearchPaper,1,1
+Chatham_2025_RussiasBlackSeaStrategy_ResearchPaper,Chatham House,Chatham House,2025,ResearchPaper,9,9
+Chatham_2026_HoldingCyberProxiestoAccount_ResearchPaper,Chatham House,Chatham House,2026,ResearchPaper,7,7
+DELFI_2026_Monitoring_Report,Fundación Maldita.es,Fundación Maldita.es,2026,Report,4,4
+DFRLab_2018_DemocraticDefense_Report,Atlantic Council,Atlantic Council,2018,Report,1,1
+DFRLab_2018_RTForeignAgent_Report,Atlantic Council,Atlantic Council,2018,Report,9,9
+DFRLab_2018_Sweden_Report,Atlantic Council,Atlantic Council Eurasia Center,2018,Report,1,1
+DFRLab_2019_DemocraticDefenseAgainstDisinfo_Report,Atlantic Council,Atlantic Council,2019,Report,5,5
+DFRLab_2019_DisinformationDemocracies_Report,DFRLab,DFRLab (Atlantic Council),2019,Report,6,6
+DFRLab_2019_MacronLeaksOperation_Report,Atlantic Council/IRSEM,Atlantic Council/IRSEM,2019,Report,16,14
+DFRLab_2019_OperationSecondaryInfektion_Report,DFRLab,Atlantic Council Digital Forensic Research Lab (DFRLab),2019,Report,15,15
+DFRLab_2020_ChinDisinfoStrategy_Report,Atlantic Council,Atlantic Council,2020,Report,3,3
+DFRLab_2020_ChinaDiaspora_Report,DFRLab,"Digital Forensic Research Lab (DFRLab), Atlantic Council",2020,Report,5,5
+DFRLab_2020_ChinaHongKongSocialMedia_Report,DFRLab,"Digital Forensic Research Lab (DFRLab), Atlantic Council",2020,Report,9,9
+DFRLab_2020_ChinaNarrativeTaiwan_Report,DFRLab,DFRLab (Atlantic Council),2020,Report,11,11
+DFRLab_2020_ChinaUseInfo_Report,DFRLab,Atlantic Council Digital Forensic Research Lab (DFRLab),2020,Report,9,9
+DFRLab_2020_DemocraticOffenseDisinfo_Report,Center for European Policy Analysis,Center for European Policy Analysis (CEPA),2017,Report,6,5
+DFRLab_2020_IranDigitalInfluence_Report,Atlantic Council,Atlantic Council,2020,Report,25,25
+DFRLab_2020_OperationCarthage_Report,DFRLab,"Digital Forensic Research Lab (DFRLab), Atlantic Council",2020,Report,4,4
+DFRLab_2021_COVIDNarrative_Report,DFRLab,DFRLab (Atlantic Council),2021,Report,16,16
+DFRLab_2021_GeorgiaReport_Report,DFRLab,DFRLab (Atlantic Council),2021,Report,14,14
+DFRLab_2022_ChinaDiscoursePowerGlobalSouth_Report,DFRLab,DFRLab (Atlantic Council),2022,Report,7,6
+DFRLab_2022_ChineseDiscoursePower_Report,DFRLab,DFRLab (Atlantic Council),2022,Report,10,10
+DFRLab_2022_KremlinAggression_Report,DFRLab,DFRLab (Atlantic Council),2022,Report,2,2
+DFRLab_2022_TheCyberStrategyandOperationsofHamas_Report,DFRLab,DFRLab (Atlantic Council),2022,Report,5,5
+DFRLab_2023_ChineseDiscoursePower_Report,DFRLab,DFRLab (Atlantic Council),2023,Report,16,16
+DFRLab_2023_DisinformationinWestAfrica_Report,Atlantic Council,Atlantic Council,2023,Report,8,7
+DFRLab_2023_NarrativeWarfare_Report,DFRLab,Atlantic Council Digital Forensic Research Lab (DFRLab),2023,Report,19,19
+DFRLab_2023_SudansprecariousInfoEnv_Report,Atlantic Council,Atlantic Council,2023,Report,13,13
+DFRLab_2023_UkraineInfoEnv_Report,Atlantic Council,Atlantic Council,2023,Report,5,5
+DFRLab_2024_CounteringRussianInformationInfluence_Report,Atlantic Council,Atlantic Council,2024,Report,9,9
+DFRLab_2024_KSAandEgyptAbuseLegalSystems_Report,Atlantic Council,Atlantic Council,2024,Report,4,4
+DFRLab_2025_RussiaNarratingWar_Report,Atlantic Council,Atlantic Council,2025,Report,8,8
+DGAP_2022_KremlinTrollNetwork_Report,German Council on Foreign Relations,DGAP,2022,Report,5,5
+DGAP_2025_ChinaExpandingCyberPlaybook_Report,Friedrich Naumann Foundation for Freedom,Friedrich Naumann Foundation for Freedom,2025,Report,6,6
+DGAP_2025_HybridRealities_Report,German Council on Foreign Relations,DGAP,2025,Report,6,6
+DIS_2026_DisinfoLiberalDem_Report,,,2026,Report,1,1
+DTL_2020_ChinaInfodemic_Report,Doublethink Lab,Doublethink Lab,2020,Report,2,2
+DTL_2020_ChineseInfodemicTaiwan_Report,Doublethink Lab,Doublethink Lab,2020,Report,5,5
+DTL_2020_DEAFENINGWHISPERS_Report,Doublethink Lab,Doublethink Lab,2020,Report,6,5
+EDMOBELUX_2023_ChildrensHealthDefense_Report,EU DisinfoLab,EU DisinfoLab,2023,Report,3,1
+EDMOBELUX_2026_FIMICampaign_Report,EDMO BELUX,EDMO BELUX,2023,Report,2,2
+EDMO_2021_PoliciesTackleDisinfoEUElections_Report,European Digital Media Observatory,European Digital Media Observatory,2021,Report,2,2
+EDMO_2022_PoliciestoTackleDisinfoEU_Report,European Digital Media Observatory,European Digital Media Observatory,2022,Report,3,3
+EDMO_2024_Monthly33_Brief,European Digital Media Observatory,European Digital Media Observatory,2024,Brief,1,1
+EDMO_2024_Monthly38_Brief,European Digital Media Observatory,European Digital Media Observatory,2024,Brief,2,2
+EDMO_2025_HowDisinfoAddressedinEU_Report,European Digital Media Observatory,European Digital Media Observatory (EDMO),2025,Report,10,10
+EDMO_2025_LiteratureReviewDisinfoEU_Report,European Digital Media Observatory,European Digital Media Observatory,2025,Report,3,2
+EDMO_2025_Monthly43_Brief,European Digital Media Observatory,European Digital Media Observatory,2025,Brief,2,2
+EDMO_2025_Monthly47_Brief,European Digital Media Observatory,European Digital Media Observatory,2025,Brief,1,1
+EDMO_2025_Monthly48_Brief,European Digital Media Observatory,European Digital Media Observatory,2025,Brief,1,1
+EDMO_2025_Monthly52_Brief,European Digital Media Observatory,European Digital Media Observatory,2025,Brief,1,1
+EDMO_2025_Monthly54_Brief,European Digital Media Observatory,European Digital Media Observatory,2025,Brief,1,1
+EDMO_2026_Monthly57_Brief,European Digital Media Observatory,European Digital Media Observatory,2026,Brief,1,1
+EEAS_2021_Covid19VaccineRelatedDisinformation_Report,European External Action Service,EEAS,2021,Report,7,7
+EEAS_2022_AnnualActivityReport_Report,European External Action Service,EEAS,2022,Report,1,1
+EEAS_2022_CounterFIMIAnnualReport_Report,European External Action Service,EEAS,2022,Report,3,3
+EEAS_2023_1stFIMIThreatReport_Report,European External Action Service,EEAS,2023,Report,7,7
+EEAS_2023_FIMITargetingLGBTIQ_Report,European External Action Service,EEAS,2023,Report,8,8
+EEAS_2024_2ndFIMIThreatReport_Report,European External Action Service,EEAS,2024,Report,7,7
+EEAS_2024_ActivitiestoCounterFIMI_Report,European External Action Service,EEAS,2024,Report,4,4
+EEAS_2024_AnnualActivityReport_Report,European External Action Service,EEAS,2024,Report,2,1
+EEAS_2024_HumanRightsandDemocracy_Report,European External Action Service,EEAS,2024,Report,1,1
+EEAS_2024_IdentityBasedDisinfoGuidelines_MethdologyNote,European External Action Service,EEAS,2024,MethodologyNote,4,3
+EEAS_2025_3rdFIMIThreatReport_Report,European External Action Service,EEAS,2025,Report,12,11
+EEAS_2025_ImplementationEUESA_Report,European External Action Service,EEAS,2025,Report,2,1
+EEAS_2026_4thFIMIThreatReport_Report,European External Action Service,EEAS,2026,Report,17,17
+EFIS_2019_IntSecurityOverview2019_Report,Estonian Foreign Intelligence Service,Estonian Foreign Intelligence Service,2019,Report,4,4
+EFIS_2020_IntSecurityOverview2020_Report,Estonian Foreign Intelligence Service,Estonian Foreign Intelligence Service,2020,Report,6,6
+EFIS_2021_IntSecurityOverview2021_Report,Estonian Foreign Intelligence Service,Estonian Foreign Intelligence Service,2021,Report,12,12
+EFIS_2022_IntSecurityOverview2022_Report,Estonian Foreign Intelligence Service,Estonian Foreign Intelligence Service,2022,Report,9,9
+EFIS_2023_IntSecurityOverview2023_Report,Estonian Foreign Intelligence Service,Estonian Foreign Intelligence Service,2023,Report,8,8
+EFIS_2025_IntSecurityOverview2025_Report,Estonian Foreign Intelligence Service,Estonian Foreign Intelligence Service,2025,Report,6,6
+EFIS_2026_IntSecurityEstonia_Report,Estonian Foreign Intelligence Service,Estonian Foreign Intelligence Service,2026,Report,7,7
+ENISA_2020_CyberEspionage_Report,ENISA,European Union Agency for Cybersecurity (ENISA),2020,Report,2,2
+ENISA_2021_ThreatLandscape_Report,ENISA,ENISA,2021,Report,3,3
+ENISA_2022_ThreatLandscape_Report,ENISA,ENISA,2022,Report,9,9
+ENISA_2023_ThreatLandscape_Report,ENISA,ENISA,2023,Report,4,3
+ENISA_2023_TransportThreatLandscape_Report,ENISA,ENISA,2023,Report,9,9
+ENISA_2024_ThreatLandscape_Report,ENISA,ENISA,2024,Report,9,7
+ENISA_2025_ThreatFinance_Report,ENISA,ENISA,2025,Report,3,3
+ENISA_2025_ThreatLandscape_Report,ENISA,ENISA,2025,Report,12,12
+EUCOM_2021_TheEUin2021_Report,European Commission,European Commission,2021,Report,1,1
+EUCON_2015_Conclusions_PolicyBrief,European Council,European Council,2015,Brief,1,1
+EUDL_2019_InfluencingPolicymakersFakeMedia_Report,EU DisinfoLab,EU Disinfo Lab,2019,Report,2,2
+EUDL_2020_FrenchLanguageChineseStateMedia_Report,EU DisinfoLab,EU DisinfoLab,2020,Report,3,3
+EUDL_2020_HowInfoPortalsHide_Report,EU DisinfoLab,EU DisinfoLab,2020,Report,5,5
+EUDL_2020_IndianChronicles_Report,EU DisinfoLab,EU DisinfoLab,2020,Report,14,14
+EUDL_2020_MonetizationDisinfo_Report,European Digital Lab,European Digital Lab,2020,Report,2,2
+EUDL_2021_SpanishDisinfoPlaform_Report,EU DisinfoLab,EU DisinfoLab,2021,Report,3,3
+EUDL_2022_DisinfoTelegram_Report,EU DisinfoLab,EU DisinfoLab,2022,Report,1,1
+EUDL_2022_MediaClone_Report,EU DisinfoLab,EU DisinfoLab,2022,Report,3,3
+EUDL_2023_BadSourceInvesitagion_Report,EU DisinfoLab,EU DisinfoLab,2023,Report,2,2
+EUDL_2023_DisinfoLandscapeHungary_Factsheet,EU DisinfoLab,EU DisinfoLab,2023,Factsheet,1,1
+EUDL_2023_DisinfoLandscapeIreland_Factsheet,EU DisinfoLab,EU DisinfoLab,2023,Factsheet,1,1
+EUDL_2023_DisinfoLandscapeNetherlands_Factsheet,EU DisinfoLab,EU DisinfoLab,2023,Factsheet,1,1
+EUDL_2023_DisinfoLandscapeSlovakia_Factsheet,EU DisinfoLab,EU DisinfoLab,2023,Factsheet,2,2
+EUDL_2024_CounteringDisinformation_Booklet,,,2024,Booklet,1,1
+EUDL_2024_DisinfoLandscapeBelgium_Factsheet,EU DisinfoLab,EU DisinfoLab,2024,Factsheet,1,1
+EUDL_2024_DisinfoLandscapeCyprus_Factsheet,EU DisinfoLab,EU DisinfoLab,2024,Factsheet,1,1
+EUDL_2024_DisinfoLandscapeCzechRepublic_Factsheet,EU DisinfoLab,EU DisinfoLab,2024,Factsheet,1,1
+EUDL_2024_DisinfoLandscapeDenmark_Factsheet,EU DisinfoLab,EU DisinfoLab,2024,Factsheet,2,1
+EUDL_2024_DisinfoLandscapeLuxembourg_Factsheet,EU DisinfoLab,EU DisinfoLab,2024,Factsheet,1,0
+EUDL_2024_DisinfoLandscapeMalta_Factsheet,EU DisinfoLab,EU DisinfoLab,2024,Factsheet,2,2
+EUDL_2025_CIBVisualisation_Report,,,2025,Report,1,1
+EUDL_2025_DisinfoLandscapeAustria_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,1,1
+EUDL_2025_DisinfoLandscapeBulgaria_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,3,3
+EUDL_2025_DisinfoLandscapeEstonia_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,2,2
+EUDL_2025_DisinfoLandscapeFinland_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,5,4
+EUDL_2025_DisinfoLandscapeFrance_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,6,6
+EUDL_2025_DisinfoLandscapeGermany_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,5,5
+EUDL_2025_DisinfoLandscapeItaly_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,2,2
+EUDL_2025_DisinfoLandscapeLithuania_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,5,5
+EUDL_2025_DisinfoLandscapePoland_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,3,3
+EUDL_2025_DisinfoLandscapePortugal_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,1,1
+EUDL_2025_DisinfoLandscapeRomania_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,2,2
+EUDL_2025_DisinfoLandscapeSweden_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,1,0
+EUDL_2025_HeatHarmfulEnvAgenda_Report,,,2025,Report,5,5
+EUDL_2025_RegulatoryChallengesandGapsAddressingSystemicAbuse_Report,EU DisinfoLab,EU DisinfoLab,2025,Report,20,20
+EUDL_2026_CommonOperationalPicture_Report,EU DisinfoLab,EU DisinfoLab,2026,Report,3,3
+EUDL_2026_DisinfoLandscapeSpain_Factsheet,EU DisinfoLab,EU DisinfoLab,2026,Factsheet,4,4
+EUDL_EPRS_2019_AutomatedTacklingDisinfo_Report,European Science-Media Hub,European Science-Media Hub,2019,Report,10,10
+EUD_2025_DisinfoLandscapeLatvia_Factsheet,EU DisinfoLab,EU DisinfoLab,2025,Factsheet,5,5
+EUISS_2019_RussainWB_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2019,Brief,1,1
+EUISS_2020_ApproachestoPeaceUkraine_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies (EUISS),2020,Brief,1,1
+EUISS_2020_BelarusunderRussianCoercion_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2020,Brief,1,1
+EUISS_2020_ChinaRussia_Brief,European Union Institute for Security Studies,EU Institute for Security Studies,2020,Brief,1,1
+EUISS_2020_RussiainSubAfrica_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2020,Brief,5,5
+EUISS_2022_HybridthreatsinAfrica_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2022,Brief,2,2
+EUISS_2023_CFIWesternBalkans_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2023,Brief,2,2
+EUISS_2023_Intheshadowofwar_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2023,Brief,4,4
+EUISS_2024_22USelectionsFIMI_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2024,Brief,6,6
+EUISS_2025_DemocraticResilience_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2025,Brief,1,0
+EUISS_2025_DigitalDiplomacy_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,2025,Brief,1,1
+EUISS_2025_GettingInfoThreatRight_Report,European Union Institute for Security Studies,European Union Institute for Security Studies,2025,Report,1,1
+EUISS_FIMIMoldova_Brief,European Union Institute for Security Studies,European Union Institute for Security Studies,,Brief,1,1
+EUPA_2021_CounteringHybridThreat_Report,European Parliament,"European Parliament, Directorate-General for External Policies",2021,Report,1,1
+EUPA_2021_CriticalInfrastructuresStudy_Report,European Parliament,"European Parliament Policy Department, Directorate-General for External Policies",2021,Report,8,8
+EUPA_2021_DisinfoCampaignsAboutLGBTQ_Briefing,European Parliament,"European Parliament, Policy Department, Directorate-General for External Policies",2021,Briefing,2,2
+EUPA_2021_DisinfoandPropaganda_Report,European Parliament,European Parliament,2021,Report,28,28
+EUPA_2021_DisinformationMigrantMinorities_Report,"European Parliament, Policy Department for External Policies","European Parliament, Policy Department for External Policies",2018,Report,10,9
+EUPA_2021_InvestinginDestabilisation_Report,European Parliament,European Parliament,2021,Report,9,9
+EUPA_2021_MisuseofSocialMedia_Report,European Parliament,European Parliament,2021,Report,17,17
+EUPA_2022_ForeignInterference_Report,European Parliament,European Parliament,2022,Report,4,4
+EUPA_2023_ForeignInterference_Report,European Parliament,European Parliament,2023,Report,3,3
+FBI_2026_IranCyberactors_Reports,Federal Bureau of Investigation,Federal Bureau of Investigation,2026,Report,2,2
+GAC_NationalCyberThreatAsst2526_Report,Communications Security Establishment,Communications Security Establishment,,Report,3,3
+GDI_2023_GermanyUkraineNarrative_Report,Global Disinformation Index,Global Disinformation Index,2023,Report,2,2
+GDI_2024_EUParliamentElections_Report,Global Disinformation Index,Global Disinformation Index,2024,Report,3,3
+GDI_2024_SenegalDisinfo_Report,Global Disinformation Index,Global Disinformation Index,2024,Report,3,3
+GDI_2025_StateofDisinfoGermany_Report,Global Disinformation Index,Global Disinformation Index,2025,Report,3,3
+GEC_2020_KremlinFundedMedia_Report,Global Engagement Center,Global Engagement Center (US State Dept),2020,Report,15,15
+GEC_2020_PillarsofRussiasDisinfo_Report,Global Engagement Center,Global Engagement Center (US State Dept),2020,Report,10,8
+GEC_2022_KremlinsChemicalWeaponsDisinfo_Report,Global Engagement Center,Global Engagement Center (US State Dept),2022,Report,8,8
+GEC_2023_ChinaDisinfo_Report,Global Engagement Center,Global Engagement Center (US State Dept),2023,Report,31,31
+GEC_2023_DisinfoBrazil_Report,Global Engagement Center,Global Engagement Center (US State Dept),2023,Report,5,5
+GEC_2024_AntisemitismDisinfo_Report,Global Engagement Center,Global Engagement Center (US State Dept),2024,Report,27,27
+GRRM_2022_AnnualReport_Report,G7 Rapid Response Mechanism,G7 Rapid Response Mechanism,2022,Report,2,2
+GSSC_2024_FortifyingDemocracies_Report,GSSC,GSSC,2024,Report,2,2
+GSSC_2024_RussiaDisinfoMoldova_Report,,,2024,Report,6,6
+GSSC_2026_CounteringFIMI_Report,GSSC,GSSC,2026,Report,20,18
+Graphika_2023_AgitatetheDebate_Report,Graphika,Graphika,2023,Report,1,1
+Graphika_2024_TheAmericans_Report,Graphika,Graphika,2024,Report,3,3
+Graphika_2025_GlobalHacktivistThreats_Report,Graphika,Graphika,2025,Report,3,3
+Graphika_2025_KeepingUpWithHacktivist_Report,Graphika,Graphika,2025,Report,4,3
+HDMO_2023_RussianPropagandaMainstream_Report,HDMO,HDMO,2023,Report,1,1
+HybridCoE_2019_CounteringDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2019,Report,3,3
+HybridCoE_2020_ChianInfoOper_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2020,Report,7,5
+HybridCoE_2020_TrendReport_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2020,Report,3,3
+HybridCoE_2021_DeterringDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2021,Report,1,1
+HybridCoE_2021_DisinfoTrends_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2017,Report,2,1
+HybridCoE_2021_EffectiveStatePracticesAgainstDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2021,Report,4,4
+HybridCoE_2021_HybritThreatLandscape_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2021,Report,4,2
+HybridCoE_2021_PublicPrivateCooperation_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2017,Report,1,0
+HybridCoE_2022_AIBasedTechnologies_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2022,Report,2,2
+HybridCoE_2022_FIMIDisarm_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2022,Report,17,17
+HybridCoE_2022_KremlinsMessagingonUKR_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2022,Report,7,7
+HybridCoE_2023_HumortoCombatDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2023,Report,4,4
+HybridCoE_2023_IdentityToolforDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2023,Report,2,2
+HybridCoE_2023_PreventingElectoralnInf_Report,European Centre of Excellence for Countering Hybrid Threats,The European Centre of Excellence for Countering Hybrid Threats,2023,Report,3,3
+HybridCoE_2024_CounteringHybridThreatstoElections_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2024,Report,2,2
+HybridCoE_2024_HowUKRFightsRUSDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2024,Report,9,9
+HybridCoE_2024_RussiasHybridThreatTactics_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2023,Report,5,4
+HybridCoE_2024_SecurityandGeopoliticsArctic_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2024,Report,1,1
+HybridCoE_2024_TheImpactofKremlinDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2024,Report,7,7
+HybridCoE_2024_UkrainesPositionRussiaThinking_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2024,Report,2,2
+HybridCoE_2025_ChinaNarrativeAfrica_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2025,Report,7,7
+HybridCoE_2025_CounteringDisinfoEuroAtlantic_Report,European Centre of Excellence for Countering Hybrid Threats,The European Centre of Excellence for Countering Hybrid Threats,2017,Report,1,0
+HybridCoE_2025_HybridThreatsRussiaSvalbard_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2024,Report,10,9
+HybridCoE_2025_RoleofNSAinRussianHybridThreats_Handbook,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2025,Handbook,14,14
+HybridCoE_2025_StateSponsoredProxy_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2025,Report,1,1
+HybridCoE_2025_TargetedDisinfo_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2025,Report,4,4
+HybridCoe_2018_Cyberspace_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2018,Report,1,1
+HybridCoe_2018_StrategicAnalysis_Report,European Centre of Excellence for Countering Hybrid Threats,Hybrid CoE,2018,Report,2,2
+ISAC_2024_FIMICollectiveFindingsElections_Report,FIMI-ISAC,FIMI-ISAC,2024,Report,8,8
+ISAC_2025_CzechiaCountryElectionRiskAssessment_Report,FIMI-ISAC,FIMI-ISAC,2025,Report,11,11
+ISAC_2025_MoldovaCountryElectionRiskAssessmentCERA_Report,FIMI-ISAC,FIMI-ISAC,2025,Report,15,15
+ISAC_2025_MoldovaElectionCountryReport_Report,,,2025,Report,27,27
+ISAC_2025_PolandCountryElectionRiskAssessmentCERA_Report,FIMI-ISAC,FIMI-ISAC,2025,Report,16,15
+ISAC_2025_PolishElectionCountryReport_Report,FIMI-ISAC,FIMI-ISAC,2025,Report,39,39
+ISC_2016_2017_AnnualReport1617_Report,Intelligence and Security Committee of Parliament,Intelligence and Security Committee of Parliament,2016,Report,3,3
+ISC_2017_2018_AnnualReport1718_Report,Intelligence and Security Committee of Parliament,Intelligence and Security Committee of Parliament,2017,Report,1,1
+ISC_2020_RussiaIntelligence_Report,Intelligence and Security Committee of Parliament,Intelligence and Security Committee of Parliament,2020,Report,5,4
+ISC_2022_2023_AnnualReport2223_Report,Intelligence and Security Committee of Parliament,Intelligence and Security Committee of Parliament,2022,Report,1,1
+ISC_2023_2025_AnnualReport2325_Report,Intelligence and Security Committee of Parliament,Intelligence and Security Committee of Parliament,2023,Report,2,2
+ISC_2023_ChinaIntelligence_Report,Intelligence and Security Committee of Parliament,Intelligence and Security Committee of Parliament,2023,Report,10,10
+ISC_2025_IranIntelligence_Report,Intelligence and Security Committee of Parliament,Intelligence and Security Committee of Parliament,2025,Report,13,13
+ISD_2021_CrimeanNews_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2020,Report,5,4
+ISD_2021_NarrativesofAntiImmigrants_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2021,Report,8,8
+ISD_2022_InfoWarfareWikipedia_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2022,Report,2,2
+ISD_2022_MonitoringDisinfoInfluenceCampaignsElections_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2022,Report,4,4
+ISD_2024_AnalysingClaimsofElectoralInterference_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2024,Report,1,1
+ISD_2024_OnlineGenderedAbuseandDisinformationDuringtheSouth-AfricanElections_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2024,Report,1,1
+ISD_2024_ProKremlinPropagandaTargetsSouthAfricans_Report,Centre for Information Resilience,Centre for Information Resilience,2024,Report,4,4
+ISD_2024_RussianInformationWarfare_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2024,Report,9,8
+ISD_2024_SafeguardingElectionsinDigitalAge_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2024,Report,2,2
+ISD_2025_AssessingMitigatingConflictRelatedOnlineRisks_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2025,Report,2,2
+ISD_2025_ConflictAmplifiedDisinfo_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2025,Report,2,2
+ISD_2025_CzechiaCountryElectionRisk_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2025,Report,12,12
+ISD_2025_GermanyFIMIFederalElection_Report,Institute for Strategic Dialogue,Institute for Strategic Dialogue,2025,Report,28,27
+ISFED_2022_DisinfoNarratives_Report,International Society for Fair Elections and Democracy,ISFED,2022,Report,4,4
+ISFED_2024_TikTok_Report,International Society for Fair Elections and Democracy,ISFED,2024,Report,1,1
+ISFED_2025_PropagandaInformationOperationsinGeorgia_Report,International Society for Fair Elections and Democracy,International Society for Fair Elections and Democracy (ISFED),2025,Report,10,10
+KAPO_2022_AnnualReview2122_Report,Estonian Internal Security Service,KAPO,2022,Report,5,5
+KAPO_2023_AnnualReview2223_Report,Estonian Internal Security Service,Estonian Internal Security Service,2023,Report,6,6
+KAPO_2024_AnnualReview2324_Report,Estonian Internal Security Service,Estonian Internal Security Service (KAPO),2024,Report,11,11
+KAPO_2025_AnnualReview2425_Report,Estonian Internal Security Service,Estonian Internal Security Service (KAPO),2025,Report,11,11
+KAPO_2026_AnnualReview2526_Report,Estonian Internal Security Service,Estonian Internal Security Service (KAPO),2026,Report,7,7
+LIIA_2015_LatvianForeignSecurityPolicyYearbook15_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2015,Report,7,7
+LIIA_2016_LatvianForeignSecurityPolicyYearbook16_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2016,Report,3,3
+LIIA_2017_LatvianForeignSecurityPolicyYearbook17_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2017,Report,3,3
+LIIA_2018_LatvianForeignSecurityPolicyYearbook18_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2018,Report,7,7
+LIIA_2019_LatvianForeignSecurityPolicyYearbook19_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2019,Report,5,5
+LIIA_2020_LatvianForeignSecurityPolicyYearbook_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2017,Report,5,4
+LIIA_2021_LatvianForeignSecurityPolicyYearbook21_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2021,Report,9,9
+LIIA_2022_HybridThreatsTaiwanBaltics_Report,Lithuanian Institute of International Affairs,Lithuanian Institute of International Affairs,2022,Report,6,6
+LIIA_2022_LatvianForeignSecurityPolicyYearbook22_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2022,Report,5,5
+LIIA_2023_ChinaBalticStates_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2023,Report,7,7
+LIIA_2023_LatvianForeigSecurityPolicyYearbook23_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2023,Report,6,6
+LIIA_2024_ChineseInfoOper_Report,Lithuanian Institute of International Affairs,Lithuanian Institute of International Affairs,2023,Report,1,0
+LIIA_2025_LatvianForeignSecurityPolicyYearbook25_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2025,Report,3,3
+LIIA_2026_LatvianForeignSecurityPolicyYearbook_Report,Latvian Institute of International Affairs,Latvian Institute of International Affairs,2026,Report,12,11
+MDF_2017_AntiWest2016_Report,Media Development Foundation,Media Development Foundation (Georgia),2017,Report,3,3
+MDF_2017_KremlinIndex_Report,Media Development Foundation,Media Development Foundation (Georgia),2017,Report,7,7
+MDF_2019_AntiWest2018_Report,Media Development Foundation,Media Development Foundation (Georgia),2019,Report,7,7
+MDF_2020_AntiWest2019_Report,Media Development Foundation,Media Development Foundation (Georgia),2020,Report,15,14
+MDF_2021_FIMICampaign_Report,Media Development Foundation,Media Development Foundation (Georgia),2021,Report,10,9
+MDF_2021_GeorgiaMediaPropaganda_Report,Media Development Foundation,Media Development Foundation (Georgia),2021,Report,1,1
+MDF_2021_Infodemic_Report,Media Development Foundation,Media Development Foundation (Georgia),2021,Report,7,7
+MDF_2022_AntiWest_Report,Media Development Foundation,Media Development Foundation (Georgia),2022,Report,10,10
+MDF_2022_RussianChineseInfluence_Report,European Values Center for Security Policy,European Values Center for Security Policy,2022,Report,11,11
+MDF_2022_RussianInfoWarfare_Report,Media Development Foundation,Media Development Foundation (Georgia),2022,Report,19,18
+MDF_2024_AntiWesternPropagandaDisinfo_Report,Media Development Foundation,Media Development Foundation (Georgia),2024,Report,7,7
+MDF_2025_FIMIGeorgia_Report,Media Development Foundation,Media Development Foundation (Georgia),2025,Report,17,17
+MDF_2025_GenderDisinfo_Report,Media Development Foundation,Media Development Foundation (Georgia),2025,Report,6,5
+MDF_2026_MediaDisinfo_Report,Media Development Foundation,Media Development Foundation and Myth Detector,2026,Report,5,5
+MERICS_2019_HongKongProtest_Report,MERICS,MERICS,2019,Report,2,2
+MERICS_2020_ChinaCovidCrisis_Brief,MERICS,MERICS,2020,Brief,1,1
+MERICS_2020_CovidConsqChina_Report,MERICS,MERICS,2020,Report,2,2
+MERICS_2020_EUChinaPolicy_Report,MERICS,MERICS,2020,Report,9,8
+MERICS_2021_ChinaSubnationalDiplomacy_Report,MERICS,MERICS,2021,Report,1,1
+MERICS_2022_WinterOlympics_Brief,MERICS,Mercator Institute for China Studies (MERICS),2022,Brief,2,2
+MERICS_2023_DisinformationTaiwan_Report,MERICS,Mercator Institute for China Studies (MERICS),2023,Report,2,2
+MERICS_2023_ImageControl_Report,MERICS,MERICS,2023,Report,1,1
+MERICS_2023_TaiwanPolicy_Brief,MERICS,Mercator Institute for China Studies (MERICS),2023,Brief,2,2
+MPF_2023_MalignForeignInterferenceVideoGame_Report,,,2017,Report,8,5
+MPF_2025_BeyondOperationDoppelganger_Report,,,2025,Report,39,37
+MPF_2025_HistoryBattlefield_Report,,,2022,Report,41,40
+MPF_2026_CentralizationChinaInfo_Report,China Media Project,China Media Project,2026,Report,8,8
+MPF_2026_PsychDefense_Report,Swedish Psychological Defence Agency,Swedish Psychological Defence Agency (MPF),2026,Report,25,24
+MPF_2026_Tiktok_Report,European Values Center for Security Policy,European Values Center for Security Policy,2026,Report,2,2
+NATOStratCom_2022_DefiningCapabilities_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2017,Report,1,0
+NATOStratcom_2015_RussianInfoCampaign_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2015,Report,11,11
+NATOStratcom_2016_EuroAtlanticValues_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2016,Report,20,20
+NATOStratcom_2016_Latvia_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2016,Report,10,10
+NATOStratcom_2016_MoldovaInfEnv_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2016,Report,9,9
+NATOStratcom_2016_RussiaInfoWarfare_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2016,Report,2,2
+NATOStratcom_2016_RussianPropaganda_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2016,Report,5,5
+NATOStratcom_2016_SocialMediaHybridWarfare_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2016,Report,13,13
+NATOStratcom_2016_UKRSocialMedia_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2016,Report,6,6
+NATOStratcom_2017_DigitalHydra_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2017,Report,3,2
+NATOStratcom_2018_RussiaFootprintV1_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2018,Report,15,14
+NATOStratcom_2019_DisinfoSweden_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2019,Report,3,2
+NATOStratcom_2019_HybridThreats_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2019,Report,33,33
+NATOStratcom_2019_TrendsandDevelopments_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2019,Report,5,5
+NATOStratcom_2020_EasternAsia_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2017,Report,7,6
+NATOStratcom_2020_InfoLaunderingBaltic_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2020,Report,33,33
+NATOStratcom_2020_InformationLaunderingGermany_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2020,Report,6,6
+NATOStratcom_2020_MessagingManipulation_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2020,Report,2,2
+NATOStratcom_2020_MitigatingDsinfo_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2020,Report,2,2
+NATOStratcom_2020_RussiaFootprint_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2020,Report,11,9
+NATOStratcom_2020_SEAandEUDisinfo_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2020,Report,5,5
+NATOStratcom_2021_AbuseofHistory_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,15,14
+NATOStratcom_2021_Covid19NordicBaltic_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,1,1
+NATOStratcom_2021_Cyber_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,13,13
+NATOStratcom_2021_GeorgiaInfoEnv_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,13,13
+NATOStratcom_2021_RussianMediaLandscape_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,4,4
+NATOStratcom_2021_RussiasActivitiesAfrica_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,4,4
+NATOStratcom_2021_RussiasfootprintWesternBalkan_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,5,5
+NATOStratcom_2021_TheDoubleEdgedSwordAI_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2021,Report,1,1
+NATOStratcom_2022_ChinaInfluenceLATSWE_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2022,Report,16,16
+NATOStratcom_2022_CommunicationAnalysis_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2022,Report,12,12
+NATOStratcom_2022_InfoLaunderingMedia_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2022,Report,12,12
+NATOStratcom_2022_RussiaOutreachSyria_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2022,Report,2,2
+NATOStratcom_2022_SocialMediaManipulation_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2022,Report,2,2
+NATOStratcom_2023_ExploratoryResearchSahel_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2023,Report,2,2
+NATOStratcom_2023_InformationConflict_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2023,Report,12,11
+NATOStratcom_2023_KremlinCommunicationStrategy_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2023,Report,23,23
+NATOStratcom_2023_SinoRussianInfoOper_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2023,Report,6,6
+NATOStratcom_2023_SocialMediaManipulationAssest_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2023,Report,1,1
+NATOStratcom_2023_StrategicCommunicationsCovid19_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2023,Report,11,11
+NATOStratcom_2024_ClimateEnvInfoActivities_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2024,Report,4,4
+NATOStratcom_2024_DontShootMessenger_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2024,Report,1,1
+NATOStratcom_2024_DoppelgangerCase_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2024,Report,3,3
+NATOStratcom_2024_RUSIIO_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2024,Report,54,53
+NATOStratcom_2024_RUSProxyMediaActorsUKR_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2024,Report,49,49
+NATOStratcom_2024_SocialMediaManipSale_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2024,Report,4,4
+NATOStratcom_2025_KremlinComStrat_Report,,,2025,Report,22,22
+NATOStratcom_2025_RussianInfoOperations_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2025,Report,11,10
+NATOStratcom_2025_VirtualMaipulation_Brief,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2025,Brief,9,9
+NATOStratcom_2026_AssessingPRCMedia_Report,,,2026,Report,2,2
+NATOStratcom_2026_AttributionRussianInfoInf_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2026,Report,5,5
+NATOStratcom_2026_ChinasInfluenceNordicBaltic_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2026,Report,19,18
+NATOStratcom_2026_CounteringIIOsNordicBaltic_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2022,Report,5,3
+NATOStratcom_2026_SocialMediaManipulation_Report,NATO Strategic Communications Centre of Excellence,NATO StratCom COE,2026,Report,1,1
+NATOStratcom_HybridCoE_2022_AttributingInfoInfluenceOperations_Report,NATO StratCom COE and Hybrid CoE,NATO StratCom COE and Hybrid CoE,2017,Report,3,2
+NCSC_2021_AnnualReview21_Report,National Cyber Security Centre,National Cyber Security Centre (NCSC),2021,Report,2,2
+NCSC_2023_AnnualReview_Report,National Cyber Security Centre,National Cyber Security Centre,2023,Report,2,2
+NCTV_2022_CyberSecurityAsses2022_Report,National Coordinator for Counterterrorism and Security,NCTV,2022,Report,3,3
+NCTV_2023_CybersecurityAsses2023_Report,National Coordinator for Counterterrorism and Security,NCTV,2023,Report,3,3
+NCTV_2024_CybersecurityAsses2024_Report,National Coordinator for Counterterrorism and Security,NCTV,2024,Report,4,4
+NCTV_2025_CybersecurityAsses2025_Report,National Coordinator for Counterterrorism and Security,NCTV,2025,Report,4,3
+ODNI_2021_ForeignThreats20Elections_Report,Office of the Director of National Intelligence,Office of the Director of National Intelligence,2021,Report,8,8
+ODNI_2022_ThreatAsst2022_Report,Office of the Director of National Intelligence,Office of the Director of National Intelligence,2022,Report,4,4
+ODNI_2023_ThreatAsst_Report,Office of the Director of National Intelligence,Office of the Director of National Intelligence,2023,Report,2,2
+ODNI_2024_ForeignThreatstoUSElections_Report,Office of the Director of National Intelligence,Office of the Director of National Intelligence,2024,Report,4,3
+ODNI_2024_ThreatAsst2024_Report,Office of the Director of National Intelligence,Office of the Director of National Intelligence,2024,Report,5,3
+ODNI_2025_ThreatAsst2025_Report,Office of the Director of National Intelligence,Office of the Director of National Intelligence,2025,Report,4,4
+ODNI_2026_ThreatAsst2026_Report,Office of the Director of National Intelligence,Office of the Director of National Intelligence,2026,Report,1,1
+PST_2021_NationalThreatAsst2021_Report,Norwegian Police Security Service,Norwegian Police Security Service (PST),2021,Report,1,1
+PST_2022_NationalThreatAsst2022_Report,Norwegian Police Security Service,PST,2022,Report,1,1
+PST_2024_NationalThreatAsst2024_Report,Norwegian Police Security Service,PST,2024,Report,2,2
+PST_2025_NationalThreatAsst2025_Report,Norwegian Police Security Service,Politiets sikkerhetstjeneste (PST),2025,Report,3,3
+PST_2026_NationalThreatAsst2026_Report,Norwegian Police Security Service,Politiets sikkerhetstjeneste (PST),2026,Report,1,1
+RIA_2023_CyberSecurityEstonia23_Report,Estonian Information System Authority,RIA,2023,Report,1,1
+RIA_2024_CyberSecurityEstonia24_Report,,,2024,Report,1,1
+RIA_2025_CyberSecurityEstonia25_Report,,,2025,Report,3,2
+RIA_2026_CyberSecurityEstonia_Report,Estonian Information System Authority,RIA,2026,Report,3,2
+RUSI_2020_RussiaChinainGermany_Report,Royal United Services Institute,Royal United Services Institute for Defence and Security Studies,2020,Report,7,7
+RUSI_2025_RussiaAIandFutureDisinfo_Report,Royal United Services Institute,Royal United Services Institute,2025,Report,4,4
+SAB_2015_AnnualReport2015_Report,Constitution Protection Bureau,Constitution Protection Bureau of Latvia (SAB),2015,Report,2,2
+SAB_2016_AnnualReport2016_Report,Constitution Protection Bureau,The Constitution Protection Bureau (SAB) of the Republic of Latvia,2016,Report,2,2
+SAB_2017_AnnualReport2017_Report,Constitution Protection Bureau,Constitution Protection Bureau (SAB),2017,Report,4,4
+SAB_2019_AnnualReport2019_Report,Constitution Protection Bureau,Constitution Protection Bureau of the Republic of Latvia,2019,Report,6,6
+SAB_2020_AnnualReport2020_Report,Constitution Protection Bureau,Constitution Protection Bureau of the Republic of Latvia,2020,Report,8,8
+SAB_2021_AnnualReport2021_Report,Constitution Protection Bureau,Constitution Protection Bureau (SAB),2021,Report,5,5
+SAB_2022_AnnualReport2022_Report,,,2022,Report,4,4
+SAB_2023_AnnualReport2023_Report,Constitution Protection Bureau,Constitution Protection Bureau of the Republic of Latvia,2023,Report,7,7
+SAB_2024_AnnualReport2024_Report,,,2024,Report,4,4
+SAB_2025_AnnualReport2025_Report,Constitution Protection Bureau,Constitution Protection Bureau (SAB),2025,Report,5,5
+SCI_2019_CoveringPeriod1719_Report,US Senate Select Committee on Intelligence,U.S. Senate Select Committee on Intelligence,2017,Report,3,2
+SCI_2021_CoveringPeriod1921_Report,US Senate Select Committee on Intelligence,United States Senate Select Committee on Intelligence,2017,Report,3,2
+SUPO_2025_NationalSecurityOverview2025_Report,Supo,Supo,2025,Report,2,2
+Sinopsis_2019_ChinaDisinfo_Report,Sinopsis,Sinopsis,2019,Report,4,4
+Sinopsis_2024_RussianPropaganda_Report,,,2024,Report,3,3
+Sinopsis_2025_DisinfoLessons_Report,Sinopsis,Sinopsis,2025,Report,4,4
+VDD_2016_AnnualReport2016_Report,Estonian Internal Security Service,KAPO,2016,Report,7,7
+VDD_2017_AnnualReport2017_Report,Estonian Internal Security Service,KAPO,2017,Report,11,11
+VDD_2018_AnnualReport2018_Report,Latvian State Security Service,Latvian State Security Service (VDD),2018,Report,6,6
+VDD_2019_AnnualReport2019_Report,Latvian State Security Service,Latvian State Security Service (VDD),2019,Report,7,6
+VDD_2020_AnnualReport2020_Report,Latvian State Security Service,Latvian State Security Service (VDD),2020,Report,8,8
+VDD_2021_AnnualReport2021_Report,Latvian State Security Service,Latvian State Security Service (VDD),2021,Report,9,9
+VDD_2022_AnnualReport2022_Report,Latvian State Security Service,Latvian State Security Service (VDD),2022,Report,13,13
+VDD_2023_AnnualReport2023_Report,Latvian State Security Service,Latvian State Security Service (VDD),2023,Report,12,12
+VDD_2024_AnnualReport2024_Report,Latvian State Security Service,Latvian State Security Service (VDD),2024,Report,16,16
+VDD_2025_AnnualReport2025_Report,Latvian State Security Service,Latvian State Security Service (VDD),2025,Report,21,21
+VIGINUM_2023_ActivityReport_Report,Secrétariat général de la défense et de la sécurité nationale,Secrétariat général de la défense et de la sécurité nationale (SGDSN),2023,Report,5,5
+VIGINUM_2023_InfoManiCampaign_Report,VIGINUM,VIGINUM,2023,Report,1,1
+VIGINUM_2023_ReliableRecentNews_Report,VIGINUM,VIGINUM,2023,Report,8,8
+VIGINUM_2024_ActivityReport_Report,VIGINUM,VIGINUM,2024,Report,6,6
+VIGINUM_2024_InfoThreatOlympics_Report,VIGINUM,VIGINUM,2024,Report,9,9
+VIGINUM_2024_Matriochka_Report,VIGINUM,VIGINUM,2024,Report,4,4
+VIGINUM_2024_PORTALKOMBATNETWORKPART2_Report,VIGINUM,VIGINUM,2024,Report,3,3
+VIGINUM_2024_PORTALKOMBATNETWORKPART3_Report,VIGINUM,VIGINUM,2024,Report,1,1
+VIGINUM_2024_PORTALKOMBATNETWORK_Report,VIGINUM,VIGINUM,2024,Report,2,2
+VIGINUM_2024_RecognizeNewCaledonia_Factsheet,VIGINUM,VIGINUM,2024,Factsheet,3,2
+VIGINUM_2025_ElectionsAlgorithManipulation_Report,VIGINUM,VIGINUM,2025,Report,4,4
+VIGINUM_2025_RusInfoOper_Report,VIGINUM,VIGINUM,2025,Report,8,7
+VIGINUM_2026_FicheTechniqueStorm_Brief,VIGINUM,VIGINUM,2026,Brief,1,1
+VIGINUM_2026_FrenchElectinProtectCoord_Bulletin,Secrétariat général de la défense et de la sécurité nationale / VIGINUM,Secrétariat général de la défense et de la sécurité nationale (SGDSN) / VIGINUM,2026,Bulletin,2,2
+VIGINUM_2026_FrenchElectionsProtect_Bulletin,Secrétariat général de la défense et de la sécurité nationale,Secrétariat général de la défense et de la sécurité nationale,2026,Bulletin,4,2
+VIGINUM_2026_FrenchElections_Bulletin,Secrétariat général de la défense et de la sécurité nationale,Secrétariat général de la défense et de la sécurité nationale (SGDSN),2026,Bulletin,3,1
+VIGINUM_2026_NationalFIMIStrategy_Report,VIGINUM,VIGINUM,2026,Report,3,2
+VIGINUM_2026_TechnicStorm_Report,VIGINUM,VIGINUM,2026,Report,14,14
+VIGINUM_FCDO_EEAS_2025_AfricanInitiative_Report,VIGINUM,VIGINUM,2025,Report,20,20
+VSD_2014_NationalThreatAsst2014_Report,State Security Department of Lithuania,State Security Department of Lithuania,2014,Report,3,3
+VSD_2015_NationalThreatAsst2015_Report,State Security Department of Lithuania,State Security Department of Lithuania,2015,Report,5,5
+VSD_2016_NationalThreatAsst2016_Report,,,2016,Report,13,13
+VSD_2017_NationalThreatAsst2017_Report,State Security Department of Lithuania; Second Investigation Department under the Ministry of National Defence,State Security Department of the Republic of Lithuania; Second Investigation Department under the Ministry of National Defence,2017,Report,10,9
+VSD_2018_NationalThreatAsst2018_Report,State Security Department of Lithuania; Second Investigation Department under the Ministry of National Defence,State Security Department of the Republic of Lithuania (VSD) and the Second Investigation Department under the Ministry of National Defence (AOTD),2018,Report,9,9
+VSD_2019_NationalThreatAsst2019_Report,State Security Department of Lithuania,State Security Department of the Republic of Lithuania and Second Investigation Department under the Ministry of National Defence,2019,Report,10,10
+VSD_2020_NationalThreatAsst2020_Report,State Security Department of Lithuania,State Security Department of Lithuania,2020,Report,7,6
+VSD_2021_NationalThreatAsst2021_Report,State Security Department of Lithuania,State Security Department of Lithuania,2021,Report,10,10
+VSD_2022_NationalThreatAsst2022_Report,State Security Department of Lithuania and Defence Intelligence and Security Service under the Ministry of National Defence of Lithuania,State Security Department of the Republic of Lithuania and Defence Intelligence and Security Service under the Ministry of National Defence of the Republic of Lithuania,2022,Report,8,8
+VSD_2023_NationalThreatAsst2023_Report,State Security Department of Lithuania,VSD,2023,Report,6,6
+VSD_2025_NationalThreatAsst2024_Report,,,2025,Report,8,8
+VSD_2025_NationalThreatAsst2025_Report,State Security Department of Lithuania,State Security Department of Lithuania,2025,Report,5,5
+VSD_2026_NationalThreatAsst_Report,,,2026,Report,3,3
+VSSE_2022_Intelligence2022_Report,VSSE,VSSE,2022,Report,3,3
+VSSE_2024_Intelligence2024_Report,VSSE,VSSE,2024,Report,2,1
+VSSE_2025_Intelligence2025_Report,VSSE,VSSE,2025,Report,4,4

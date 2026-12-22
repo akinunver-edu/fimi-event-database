@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Ensure the frozen release is byte-for-byte stable across platforms.
+data/DCFIMIEvent_v2_4_3.csv -text
+data/DCFIMIEvent_v2_4_3_registries.xlsx binary
+docs/*.docx binary

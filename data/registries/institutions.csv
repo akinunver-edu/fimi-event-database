@@ -1,0 +1,98 @@
+institution_id,institution,jurisdiction,institution_type,rows,incidents
+INST-001,NATO Strategic Communications Centre of Excellence,Multinational,NATO,529,515
+INST-002,Atlantic Council,United States,Civil society,260,256
+INST-003,Center for the Study of Democracy,Bulgaria,Civil society,135,131
+INST-004,European Centre of Excellence for Countering Hybrid Threats,Multinational,EU/NATO,129,119
+INST-005,Media Development Foundation,Georgia,Civil society,114,110
+INST-006,Global Engagement Center,United States,Government,96,94
+INST-007,Latvian State Security Service,Latvia,Intelligence,93,92
+INST-008,Secrétariat général de la défense et de la sécurité nationale,France,Government,96,89
+INST-009,EU DisinfoLab,Belgium,EU-based civil society,93,88
+INST-010,FIMI-ISAC,Multinational,Civil society consortium,89,88
+INST-011,European External Action Service,Multinational,EU,78,74
+INST-012,Chatham House,United Kingdom,Civil society,73,73
+INST-013,Institute for Strategic Dialogue,United Kingdom,Civil society,76,73
+INST-014,European Parliament,Multinational,Unmapped,69,69
+INST-015,Latvian Institute of International Affairs,Latvia,Civil society,68,66
+INST-016,State Security Department of Lithuania,Lithuania,Intelligence,64,63
+INST-017,Estonian Internal Security Service,Estonia,Intelligence,58,58
+INST-018,Estonian Foreign Intelligence Service,Estonia,Intelligence,50,50
+INST-019,Alliance for Securing Democracy,United States,Unmapped,50,50
+INST-020,ENISA,Multinational,Unmapped,51,48
+INST-021,Swedish Psychological Defence Agency,Sweden,Government,46,46
+INST-022,Constitution Protection Bureau,Latvia,Unmapped,41,41
+INST-023,Intelligence and Security Committee of Parliament,United Kingdom,Parliamentary oversight,35,34
+INST-024,BECID,Multinational,Baltic (EDMO hub),34,30
+INST-025,European Digital Media Observatory,Multinational,Unmapped,31,30
+INST-026,General Intelligence and Security Service,Netherlands,Intelligence,28,27
+INST-027,European Union Institute for Security Studies,Multinational,EU,27,26
+INST-028,Office of the Director of National Intelligence,United States,Intelligence,28,25
+INST-029,Security Information Service,Czechia,Intelligence,22,21
+INST-030,MERICS,Germany,Civil society,22,21
+INST-031,GSSC,Georgia,Civil society,18,18
+INST-032,German Council on Foreign Relations,Germany,Civil society,16,16
+INST-033,International Society for Fair Elections and Democracy,Georgia,Civil society,15,15
+INST-034,IRSEM,France,Government/civil society,16,14
+INST-035,Cybersecurity and Infrastructure Security Agency,United States,Unmapped,13,13
+INST-036,National Coordinator for Counterterrorism and Security,Netherlands,Government,14,13
+INST-037,ADAC.io,Multinational,Unmapped,12,12
+INST-038,Global Disinformation Index,United Kingdom,Civil society,11,11
+INST-039,Royal United Services Institute,United Kingdom,Unmapped,11,11
+INST-040,Center for Strategic Communication and Information Security,Ukraine,Unmapped,11,11
+INST-041,Doublethink Lab,Taiwan,Civil society,11,10
+INST-042,Graphika,United States,Commercial research,11,10
+INST-043,European Science-Media Hub,Multinational,EU,8,8
+INST-044,Sinopsis,Czechia,Civil society,8,8
+INST-045,Norwegian Police Security Service,Norway,Unmapped,8,8
+INST-046,China Media Project,Hong Kong,Civil society,8,8
+INST-047,VSSE,Belgium,Intelligence,9,8
+INST-048,Federal Bureau of Investigation,United States,Unmapped,8,8
+INST-049,French Cybersecurity Agency,France,Government,8,8
+INST-050,CEDMO,Multinational,Central Europe (EDMO hub),8,8
+INST-051,Detector Media,,Unmapped,6,6
+INST-052,Adria Digital Media Observatory,,Unmapped,5,5
+INST-053,Bundesamt für Verfassungsschutz,Germany,Unmapped,5,5
+INST-054,National Cyber Security Centre,,Unmapped,5,5
+INST-055,Estonian Information System Authority,Estonia,Unmapped,5,5
+INST-056,CCB,,Unmapped,5,5
+INST-057,Communications Security Establishment,,Unmapped,5,5
+INST-058,Fundación Maldita.es,,Unmapped,4,4
+INST-059,Centre for Information Resilience,,Unmapped,4,4
+INST-060,US Senate Select Committee on Intelligence,United States,Unmapped,6,4
+INST-061,Lithuanian Institute of International Affairs,,Unmapped,5,4
+INST-062,Defence Intelligence and Security Service under the Ministry of National Defence,,Unmapped,3,3
+INST-063,European Digital Lab,,Unmapped,3,3
+INST-064,Second Investigation Department under the Ministry of National Defence,,Unmapped,4,3
+INST-065,National Security Threat Assessment,,Unmapped,3,3
+INST-066,GLOBSEC,,Unmapped,4,3
+INST-067,Lithuanian intelligence and security services,,Unmapped,2,2
+INST-068,National Security Agency,,Unmapped,2,2
+INST-069,G7 Rapid Response Mechanism,,Unmapped,2,2
+INST-070,"Foreign, Commonwealth and Development Office",,Unmapped,2,2
+INST-071,European Values Center for Security Policy,,Unmapped,2,2
+INST-072,European Parliamentary Research Service,,Unmapped,2,2
+INST-073,EDMO BELUX,,Unmapped,2,2
+INST-074,Centre for Strategic Dialogue,,Unmapped,2,2
+INST-075,Delfi Lithuania,,Unmapped,2,2
+INST-076,Australian Signals Directorate,Australia,Unmapped,2,2
+INST-077,Department of Homeland Security,,Unmapped,2,2
+INST-078,"European Parliament, Policy Department for External Policies",,Unmapped,3,2
+INST-079,Australian Security Intelligence Organisation,,Unmapped,1,1
+INST-080,Association for International Affairs,,Unmapped,1,1
+INST-081,Center for Secure Democracy,,Unmapped,1,1
+INST-082,Global Affairs Canada,,Unmapped,1,1
+INST-083,Department of Defense Cyber Crime Center,,Unmapped,1,1
+INST-084,Center for a New American Security,,Unmapped,2,1
+INST-085,Department of the Treasury,,Unmapped,1,1
+INST-086,European Commission,,Unmapped,1,1
+INST-087,European Council,,Unmapped,1,1
+INST-088,European Parliamentary Association,,Unmapped,1,1
+INST-089,European Union Delegation,,Unmapped,1,1
+INST-090,Modern Politics Foundation,,Unmapped,1,1
+INST-091,Friedrich Naumann Foundation for Freedom,,Unmapped,1,1
+INST-092,European Union Public Administration,,Unmapped,1,1
+INST-093,HDMO,,Unmapped,1,1
+INST-094,Media and Democracy Foundation,,Unmapped,1,1
+INST-095,Militaire Inlichtingen- en Veiligheidsdienst,,Unmapped,1,1
+INST-096,Supo,,Unmapped,1,1
+INST-097,Center for European Policy Analysis,United States,Unmapped,1,0

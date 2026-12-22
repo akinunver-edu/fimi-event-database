@@ -1,0 +1,213 @@
+extracted_string,rows,source_identity_id,source_identity,parent_institution_ids,parent_institutions
+NATO StratCom,28,SRC-001,NATO Strategic Communications Centre of Excellence,INST-001,NATO Strategic Communications Centre of Excellence
+NATO StratCom COE,77,SRC-001,NATO Strategic Communications Centre of Excellence,INST-001,NATO Strategic Communications Centre of Excellence
+NATO StratCom Centre of Excellence,3,SRC-001,NATO Strategic Communications Centre of Excellence,INST-001,NATO Strategic Communications Centre of Excellence
+NATO StratCom CoE,1,SRC-001,NATO Strategic Communications Centre of Excellence,INST-001,NATO Strategic Communications Centre of Excellence
+NATO Strategic Communications Centre of Excellence,417,SRC-001,NATO Strategic Communications Centre of Excellence,INST-001,NATO Strategic Communications Centre of Excellence
+Atlantic Council DFRLab,9,SRC-002,DFRLab,INST-002,Atlantic Council
+Atlantic Council Digital Forensic Research Lab,9,SRC-002,DFRLab,INST-002,Atlantic Council
+Atlantic Council Digital Forensic Research Lab (DFRLab),6,SRC-002,DFRLab,INST-002,Atlantic Council
+DFRLab,107,SRC-002,DFRLab,INST-002,Atlantic Council
+Digital Forensic Research Lab,17,SRC-002,DFRLab,INST-002,Atlantic Council
+Digital Forensic Research Lab (DFRLab),2,SRC-002,DFRLab,INST-002,Atlantic Council
+"Digital Forensic Research Lab (DFRLab), Atlantic Council",4,SRC-002,DFRLab,INST-002,Atlantic Council
+"Digital Forensic Research Lab, Atlantic Council",7,SRC-002,DFRLab,INST-002,Atlantic Council
+CSD,15,SRC-003,Center for the Study of Democracy,INST-003,Center for the Study of Democracy
+Center for the Study of Democracy,85,SRC-003,Center for the Study of Democracy,INST-003,Center for the Study of Democracy
+Centre for the Study of Democracy,34,SRC-003,Center for the Study of Democracy,INST-003,Center for the Study of Democracy
+Centre for the Study of Democracy (CSD),1,SRC-003,Center for the Study of Democracy,INST-003,Center for the Study of Democracy
+European Centre of Excellence for Countering Hybrid Threats,4,SRC-004,European Centre of Excellence for Countering Hybrid Threats,INST-004,European Centre of Excellence for Countering Hybrid Threats
+Hybrid CoE,119,SRC-004,European Centre of Excellence for Countering Hybrid Threats,INST-004,European Centre of Excellence for Countering Hybrid Threats
+The European Centre of Excellence for Countering Hybrid Threats,2,SRC-004,European Centre of Excellence for Countering Hybrid Threats,INST-004,European Centre of Excellence for Countering Hybrid Threats
+The European Centre of Excellence for Countering Hybrid Threats (Hybrid CoE),1,SRC-004,European Centre of Excellence for Countering Hybrid Threats,INST-004,European Centre of Excellence for Countering Hybrid Threats
+MDF,10,SRC-005,Media Development Foundation,INST-005,Media Development Foundation
+Media Development Foundation,80,SRC-005,Media Development Foundation,INST-005,Media Development Foundation
+Media Development Foundation (MDF),5,SRC-005,Media Development Foundation,INST-005,Media Development Foundation
+Media Development Foundation and Myth Detector,4,SRC-005,Media Development Foundation,INST-005,Media Development Foundation
+Myth Detector,14,SRC-005,Media Development Foundation,INST-005,Media Development Foundation
+Global Engagement Center,75,SRC-006,Global Engagement Center,INST-006,Global Engagement Center
+U.S. Department of State Global Engagement Center,18,SRC-006,Global Engagement Center,INST-006,Global Engagement Center
+United States Department of State Global Engagement Center,3,SRC-006,Global Engagement Center,INST-006,Global Engagement Center
+Latvia State Security Service,2,SRC-007,Latvian State Security Service,INST-007,Latvian State Security Service
+Latvian State Security Service,84,SRC-007,Latvian State Security Service,INST-007,Latvian State Security Service
+Latvian State Security Service (VDD),6,SRC-007,Latvian State Security Service,INST-007,Latvian State Security Service
+State Security Service of Latvia,1,SRC-007,Latvian State Security Service,INST-007,Latvian State Security Service
+FIMI ISAC,3,SRC-008,FIMI-ISAC,INST-010,FIMI-ISAC
+FIMI-ISAC,19,SRC-008,FIMI-ISAC,INST-010,FIMI-ISAC
+ISAC,64,SRC-008,FIMI-ISAC,INST-010,FIMI-ISAC
+Information Sharing and Analysis Centre (ISAC),3,SRC-008,FIMI-ISAC,INST-010,FIMI-ISAC
+EU Disinfo Lab,1,SRC-009,EU DisinfoLab,INST-009,EU DisinfoLab
+EU DisinfoLab,92,SRC-009,EU DisinfoLab,INST-009,EU DisinfoLab
+Atlantic Council,82,SRC-010,Atlantic Council,INST-002,Atlantic Council
+Atlantic Council Eurasia Center,1,SRC-010,Atlantic Council,INST-002,Atlantic Council
+VIGINUM,70,SRC-011,VIGINUM,INST-008,Secrétariat général de la défense et de la sécurité nationale
+"VIGINUM, FCDO and EEAS",9,SRC-011,VIGINUM,INST-008,Secrétariat général de la défense et de la sécurité nationale
+Viginum,5,SRC-011,VIGINUM,INST-008,Secrétariat général de la défense et de la sécurité nationale
+Chatham House,73,SRC-012,Chatham House,INST-012,Chatham House
+EEAS,36,SRC-013,European External Action Service,INST-011,European External Action Service
+EEAS Stratcom,8,SRC-013,European External Action Service,INST-011,European External Action Service
+European External Action Service,22,SRC-013,European External Action Service,INST-011,European External Action Service
+European External Action Service (EEAS),10,SRC-013,European External Action Service,INST-011,European External Action Service
+Institute for Strategic Dialogue,66,SRC-014,Institute for Strategic Dialogue,INST-013,Institute for Strategic Dialogue
+Institute for Strategic Dialogue (ISD),10,SRC-014,Institute for Strategic Dialogue,INST-013,Institute for Strategic Dialogue
+European Parliament,42,SRC-015,European Parliament,INST-014,European Parliament
+"European Parliament Policy Department, Directorate-General for External Policies",2,SRC-015,European Parliament,INST-014,European Parliament
+"European Parliament, Directorate-General for External Policies",1,SRC-015,European Parliament,INST-014,European Parliament
+"European Parliament, Policy Department for External Relations",18,SRC-015,European Parliament,INST-014,European Parliament
+"European Parliament, Policy Department, Directorate-General for External Policies",2,SRC-015,European Parliament,INST-014,European Parliament
+"Policy Department, Directorate-General for External Policies",4,SRC-015,European Parliament,INST-014,European Parliament
+LIIA,1,SRC-016,Latvian Institute of International Affairs,INST-015,Latvian Institute of International Affairs
+Latvian Institute of International Affairs,67,SRC-016,Latvian Institute of International Affairs,INST-015,Latvian Institute of International Affairs
+Estonian Internal Security Service,6,SRC-017,Estonian Internal Security Service,INST-017,Estonian Internal Security Service
+Estonian Internal Security Service (KAPO),5,SRC-017,Estonian Internal Security Service,INST-017,Estonian Internal Security Service
+KAPO,29,SRC-017,Estonian Internal Security Service,INST-017,Estonian Internal Security Service
+Security Police,18,SRC-017,Estonian Internal Security Service,INST-017,Estonian Internal Security Service
+Lietuvos Respublikos valstybės saugumo departamentas,8,SRC-018,State Security Department of Lithuania,INST-016,State Security Department of Lithuania
+State Security Department of Lithuania,37,SRC-018,State Security Department of Lithuania,INST-016,State Security Department of Lithuania
+State Security Department of Lithuania (VSD),3,SRC-018,State Security Department of Lithuania,INST-016,State Security Department of Lithuania
+State Security Department of the Republic of Lithuania,1,SRC-018,State Security Department of Lithuania,INST-016,State Security Department of Lithuania
+State Security Department of the Republic of Lithuania and Second Investigation Department under the Ministry of National Defence,1,SRC-018,State Security Department of Lithuania,INST-016,State Security Department of Lithuania
+VSD,7,SRC-018,State Security Department of Lithuania,INST-016,State Security Department of Lithuania
+EFIS,1,SRC-019,Estonian Foreign Intelligence Service,INST-018,Estonian Foreign Intelligence Service
+Estonian Foreign Intelligence Service,49,SRC-019,Estonian Foreign Intelligence Service,INST-018,Estonian Foreign Intelligence Service
+ASD,8,SRC-020,Alliance for Securing Democracy,INST-019,Alliance for Securing Democracy
+Alliance for Securing Democracy,39,SRC-020,Alliance for Securing Democracy,INST-019,Alliance for Securing Democracy
+Alliance for Securing Democracy at the German Marshall Fund of the United States,3,SRC-020,Alliance for Securing Democracy,INST-019,Alliance for Securing Democracy
+ENISA,49,SRC-021,ENISA,INST-020,ENISA
+European Union Agency for Cybersecurity (ENISA),2,SRC-021,ENISA,INST-020,ENISA
+MPF,28,SRC-022,Swedish Psychological Defence Agency,INST-021,Swedish Psychological Defence Agency
+Myndigheten för psykologiskt försvar,1,SRC-022,Swedish Psychological Defence Agency,INST-021,Swedish Psychological Defence Agency
+Psychological Defence Agency,1,SRC-022,Swedish Psychological Defence Agency,INST-021,Swedish Psychological Defence Agency
+Swedish Psychological Defence Agency,10,SRC-022,Swedish Psychological Defence Agency,INST-021,Swedish Psychological Defence Agency
+Swedish Psychological Defence Agency (MPF),6,SRC-022,Swedish Psychological Defence Agency,INST-021,Swedish Psychological Defence Agency
+Constitution Protection Bureau (SAB),7,SRC-023,Constitution Protection Bureau,INST-022,Constitution Protection Bureau
+Constitution Protection Bureau of Latvia,1,SRC-023,Constitution Protection Bureau,INST-022,Constitution Protection Bureau
+Constitution Protection Bureau of Latvia (SAB),4,SRC-023,Constitution Protection Bureau,INST-022,Constitution Protection Bureau
+Constitution Protection Bureau of the Republic of Latvia,4,SRC-023,Constitution Protection Bureau,INST-022,Constitution Protection Bureau
+SAB,24,SRC-023,Constitution Protection Bureau,INST-022,Constitution Protection Bureau
+The Constitution Protection Bureau (SAB) of the Republic of Latvia,1,SRC-023,Constitution Protection Bureau,INST-022,Constitution Protection Bureau
+Intelligence and Security Committee of Parliament,35,SRC-024,Intelligence and Security Committee of Parliament,INST-023,Intelligence and Security Committee of Parliament
+EDMO,7,SRC-025,European Digital Media Observatory,INST-025,European Digital Media Observatory
+European Digital Media Observatory,19,SRC-025,European Digital Media Observatory,INST-025,European Digital Media Observatory
+European Digital Media Observatory (EDMO),5,SRC-025,European Digital Media Observatory,INST-025,European Digital Media Observatory
+BECID,31,SRC-026,BECID,INST-024,BECID
+BECID – Baltic Engagement Centre for Combating Information Disorders,3,SRC-026,BECID,INST-024,BECID
+AIVD,24,SRC-027,General Intelligence and Security Service,INST-026,General Intelligence and Security Service
+General Intelligence and Security Service (AIVD),3,SRC-027,General Intelligence and Security Service,INST-026,General Intelligence and Security Service
+EU Institute for Security Studies,1,SRC-028,European Union Institute for Security Studies,INST-027,European Union Institute for Security Studies
+European Union Institute for Security Studies,25,SRC-028,European Union Institute for Security Studies,INST-027,European Union Institute for Security Studies
+European Union Institute for Security Studies (EUISS),1,SRC-028,European Union Institute for Security Studies,INST-027,European Union Institute for Security Studies
+ODNI,2,SRC-029,Office of the Director of National Intelligence,INST-028,Office of the Director of National Intelligence
+Office of the Director of National Intelligence,26,SRC-029,Office of the Director of National Intelligence,INST-028,Office of the Director of National Intelligence
+MERICS,16,SRC-030,MERICS,INST-030,MERICS
+MERICS | Mercator Institute for China Studies,1,SRC-030,MERICS,INST-030,MERICS
+Mercator Institute for China Studies (MERICS),5,SRC-030,MERICS,INST-030,MERICS
+BIS,13,SRC-031,Security Information Service,INST-029,Security Information Service
+Security Information Service,5,SRC-031,Security Information Service,INST-029,Security Information Service
+Security Information Service (BIS),4,SRC-031,Security Information Service,INST-029,Security Information Service
+GSSC,18,SRC-032,GSSC,INST-031,GSSC
+DGAP,14,SRC-033,German Council on Foreign Relations,INST-032,German Council on Foreign Relations
+German Council on Foreign Relations (DGAP),2,SRC-033,German Council on Foreign Relations,INST-032,German Council on Foreign Relations
+ISFED,11,SRC-034,International Society for Fair Elections and Democracy,INST-033,International Society for Fair Elections and Democracy
+International Society for Fair Elections and Democracy (ISFED),4,SRC-034,International Society for Fair Elections and Democracy,INST-033,International Society for Fair Elections and Democracy
+Atlantic Council/IRSEM,16,SRC-035,Atlantic Council/IRSEM,INST-002; INST-034,Atlantic Council; IRSEM
+NCTV,12,SRC-036,National Coordinator for Counterterrorism and Security,INST-036,National Coordinator for Counterterrorism and Security
+National Coordinator for Counterterrorism and Security (NCTV),2,SRC-036,National Coordinator for Counterterrorism and Security,INST-036,National Coordinator for Counterterrorism and Security
+ADAC.io,3,SRC-037,ADAC.io,INST-037,ADAC.io
+ADACIO,9,SRC-037,ADAC.io,INST-037,ADAC.io
+Center for Strategic Communication and Information Security,4,SRC-038,Center for Strategic Communication and Information Security,INST-040,Center for Strategic Communication and Information Security
+Center for Strategic Communications and Information Security,1,SRC-038,Center for Strategic Communication and Information Security,INST-040,Center for Strategic Communication and Information Security
+Center for Strategic Communications and Information Security (CSCIS),6,SRC-038,Center for Strategic Communication and Information Security,INST-040,Center for Strategic Communication and Information Security
+GDI,1,SRC-039,Global Disinformation Index,INST-038,Global Disinformation Index
+Global Disinformation Index,10,SRC-039,Global Disinformation Index,INST-038,Global Disinformation Index
+RUSI,4,SRC-040,Royal United Services Institute,INST-039,Royal United Services Institute
+Royal United Services Institute,3,SRC-040,Royal United Services Institute,INST-039,Royal United Services Institute
+Royal United Services Institute (RUSI),3,SRC-040,Royal United Services Institute,INST-039,Royal United Services Institute
+Royal United Services Institute for Defence and Security Studies,1,SRC-040,Royal United Services Institute,INST-039,Royal United Services Institute
+Doublethink Lab,11,SRC-041,Doublethink Lab,INST-041,Doublethink Lab
+Graphika,11,SRC-042,Graphika,INST-042,Graphika
+China Media Project,8,SRC-043,China Media Project,INST-046,China Media Project
+CISA,4,SRC-044,Cybersecurity and Infrastructure Security Agency,INST-035,Cybersecurity and Infrastructure Security Agency
+Cybersecurity and Infrastructure Security Agency,2,SRC-044,Cybersecurity and Infrastructure Security Agency,INST-035,Cybersecurity and Infrastructure Security Agency
+Cybersecurity and Infrastructure Security Agency (CISA),2,SRC-044,Cybersecurity and Infrastructure Security Agency,INST-035,Cybersecurity and Infrastructure Security Agency
+Sinopsis,8,SRC-045,Sinopsis,INST-044,Sinopsis
+ANSSI,7,SRC-046,French Cybersecurity Agency,INST-049,French Cybersecurity Agency
+French Cybersecurity Agency (ANSSI),1,SRC-046,French Cybersecurity Agency,INST-049,French Cybersecurity Agency
+European Science-Media Hub,8,SRC-047,European Science-Media Hub,INST-043,European Science-Media Hub
+Norwegian Police Security Service (PST),1,SRC-048,Norwegian Police Security Service,INST-045,Norwegian Police Security Service
+PST,5,SRC-048,Norwegian Police Security Service,INST-045,Norwegian Police Security Service
+Politiets sikkerhetstjeneste (PST),2,SRC-048,Norwegian Police Security Service,INST-045,Norwegian Police Security Service
+VSSE,9,SRC-049,VSSE,INST-047,VSSE
+CEDMO,7,SRC-050,CEDMO,INST-050,CEDMO
+Detector Media,6,SRC-051,Detector Media,INST-051,Detector Media
+Communications Security Establishment,4,SRC-052,Communications Security Establishment,INST-057,Communications Security Establishment
+Communications Security Establishment Canada,1,SRC-052,Communications Security Establishment,INST-057,Communications Security Establishment
+CCB,5,SRC-053,CCB,INST-056,CCB
+Estonian Information System Authority (RIA),1,SRC-054,Estonian Information System Authority,INST-055,Estonian Information System Authority
+Information System Authority (RIA),1,SRC-054,Estonian Information System Authority,INST-055,Estonian Information System Authority
+RIA,3,SRC-054,Estonian Information System Authority,INST-055,Estonian Information System Authority
+Bundesamt für Verfassungsschutz,2,SRC-055,Bundesamt für Verfassungsschutz,INST-053,Bundesamt für Verfassungsschutz
+Bundesamt für Verfassungsschutz (BfV),1,SRC-055,Bundesamt für Verfassungsschutz,INST-053,Bundesamt für Verfassungsschutz
+German Federal Office for the Protection of the Constitution,2,SRC-055,Bundesamt für Verfassungsschutz,INST-053,Bundesamt für Verfassungsschutz
+Adria Digital Media Observatory,3,SRC-056,Adria Digital Media Observatory,INST-052,Adria Digital Media Observatory
+Adria Digital Media Observatory (ADMO),2,SRC-056,Adria Digital Media Observatory,INST-052,Adria Digital Media Observatory
+National Cyber Security Centre,2,SRC-057,National Cyber Security Centre,INST-054,National Cyber Security Centre
+National Cyber Security Centre (NCSC),2,SRC-057,National Cyber Security Centre,INST-054,National Cyber Security Centre
+UK National Cyber Security Centre (NCSC),1,SRC-057,National Cyber Security Centre,INST-054,National Cyber Security Centre
+Secrétariat général de la défense et de la sécurité nationale,4,SRC-058,Secrétariat général de la défense et de la sécurité nationale,INST-008,Secrétariat général de la défense et de la sécurité nationale
+Secrétariat général de la défense et de la sécurité nationale (SGDSN),4,SRC-058,Secrétariat général de la défense et de la sécurité nationale,INST-008,Secrétariat général de la défense et de la sécurité nationale
+Lithuanian Institute of International Affairs,5,SRC-059,Lithuanian Institute of International Affairs,INST-061,Lithuanian Institute of International Affairs
+Centre for Information Resilience,4,SRC-060,Centre for Information Resilience,INST-059,Centre for Information Resilience
+Senate Select Committee on Intelligence,1,SRC-061,US Senate Select Committee on Intelligence,INST-060,US Senate Select Committee on Intelligence
+U.S. Senate Select Committee on Intelligence,3,SRC-061,US Senate Select Committee on Intelligence,INST-060,US Senate Select Committee on Intelligence
+United States Senate Select Committee on Intelligence,2,SRC-061,US Senate Select Committee on Intelligence,INST-060,US Senate Select Committee on Intelligence
+Fundación Maldita.es,4,SRC-062,Fundación Maldita.es,INST-058,Fundación Maldita.es
+National Security Threat Assessment,3,SRC-063,National Security Threat Assessment,INST-065,National Security Threat Assessment
+State Security Department of the Republic of Lithuania (VSD) and the Second Investigation Department under the Ministry of National Defence (AOTD),2,SRC-064,State Security Department of Lithuania; Second Investigation Department under the Ministry of National Defence,INST-064; INST-016,Second Investigation Department under the Ministry of National Defence; State Security Department of Lithuania
+State Security Department of the Republic of Lithuania; Second Investigation Department under the Ministry of National Defence,1,SRC-064,State Security Department of Lithuania; Second Investigation Department under the Ministry of National Defence,INST-064; INST-016,Second Investigation Department under the Ministry of National Defence; State Security Department of Lithuania
+European Digital Lab,3,SRC-065,European Digital Lab,INST-063,European Digital Lab
+Federal Bureau of Investigation,2,SRC-066,Federal Bureau of Investigation,INST-048,Federal Bureau of Investigation
+Federal Bureau of Investigation (FBI) and Cybersecurity and Infrastructure Security Agency (CISA),1,SRC-066,Federal Bureau of Investigation,INST-048,Federal Bureau of Investigation
+"VIGINUM, FCDO, EEAS",2,SRC-067,"VIGINUM, FCDO, EEAS",INST-011; INST-070; INST-008,"European External Action Service; Foreign, Commonwealth and Development Office; Secrétariat général de la défense et de la sécurité nationale"
+NATO Strategic Communications Centre of Excellence and European Centre of Excellence for Countering Hybrid Threats,2,SRC-068,NATO Strategic Communications Centre of Excellence and European Centre of Excellence for Countering Hybrid Threats,INST-004; INST-001,European Centre of Excellence for Countering Hybrid Threats; NATO Strategic Communications Centre of Excellence
+European Parliamentary Research Service,2,SRC-069,European Parliamentary Research Service,INST-072,European Parliamentary Research Service
+Centre for Strategic Dialogue,2,SRC-070,Centre for Strategic Dialogue,INST-074,Centre for Strategic Dialogue
+Delfi Lithuania,2,SRC-071,Delfi Lithuania,INST-075,Delfi Lithuania
+EDMO BELUX,1,SRC-072,EDMO BELUX,INST-073,EDMO BELUX
+EDMO BELUX 2.0,1,SRC-072,EDMO BELUX,INST-073,EDMO BELUX
+Department of Homeland Security and Federal Bureau of Investigation,2,SRC-073,Department of Homeland Security,INST-077,Department of Homeland Security
+Australian Signals Directorate,2,SRC-074,Australian Signals Directorate,INST-076,Australian Signals Directorate
+Lithuanian intelligence and security services,2,SRC-075,Lithuanian intelligence and security services,INST-067,Lithuanian intelligence and security services
+Secrétariat général de la défense et de la sécurité nationale (SGDSN) / VIGINUM,2,SRC-076,Secrétariat général de la défense et de la sécurité nationale / VIGINUM,INST-008,Secrétariat général de la défense et de la sécurité nationale
+"European Parliament, Policy Department for External Policies",3,SRC-077,"European Parliament, Policy Department for External Policies",INST-078,"European Parliament, Policy Department for External Policies"
+European Values Center for Security Policy,2,SRC-078,European Values Center for Security Policy,INST-071,European Values Center for Security Policy
+GLOBSEC,3,SRC-079,GLOBSEC,INST-066,GLOBSEC
+G7 Rapid Response Mechanism,2,SRC-080,G7 Rapid Response Mechanism,INST-069,G7 Rapid Response Mechanism
+State Security Department of the Republic of Lithuania and Defence Intelligence and Security Service under the Ministry of National Defence,2,SRC-081,State Security Department of Lithuania and Defence Intelligence and Security Service under the Ministry of National Defence,INST-062; INST-016,Defence Intelligence and Security Service under the Ministry of National Defence; State Security Department of Lithuania
+HDMO,1,SRC-082,HDMO,INST-093,HDMO
+CEDMO/GLOBSEC,1,SRC-083,CEDMO/GLOBSEC,INST-050; INST-066,CEDMO; GLOBSEC
+Australian Security Intelligence Organisation (ASIO),1,SRC-084,Australian Security Intelligence Organisation,INST-079,Australian Security Intelligence Organisation
+Association for International Affairs (AMO),1,SRC-085,Association for International Affairs,INST-080,Association for International Affairs
+European Commission,1,SRC-086,European Commission,INST-086,European Commission
+CISA | FBI | NSA,1,SRC-087,CISA | FBI | NSA,INST-035; INST-048; INST-068,Cybersecurity and Infrastructure Security Agency; Federal Bureau of Investigation; National Security Agency
+European Council,1,SRC-088,European Council,INST-087,European Council
+Center for Secure Democracy,1,SRC-089,Center for Secure Democracy,INST-081,Center for Secure Democracy
+Center for a New American Security,2,SRC-090,Center for a New American Security,INST-084,Center for a New American Security
+European Union Public Administration,1,SRC-091,European Union Public Administration,INST-092,European Union Public Administration
+European Union Delegation,1,SRC-092,European Union Delegation,INST-089,European Union Delegation
+MIVD | AIVD,1,SRC-093,MIVD | AIVD,INST-026; INST-095,General Intelligence and Security Service; Militaire Inlichtingen- en Veiligheidsdienst
+Global Affairs Canada,1,SRC-094,Global Affairs Canada,INST-082,Global Affairs Canada
+European Parliamentary Association,1,SRC-095,European Parliamentary Association,INST-088,European Parliamentary Association
+FBI and CISA,1,SRC-096,FBI and CISA,INST-035; INST-048,Cybersecurity and Infrastructure Security Agency; Federal Bureau of Investigation
+"FBI, CISA, and Treasury",1,SRC-097,"FBI, CISA, and Treasury",INST-035; INST-085; INST-048,Cybersecurity and Infrastructure Security Agency; Department of the Treasury; Federal Bureau of Investigation
+"FBI, CISA, NSA et al.",1,SRC-098,"FBI, CISA, NSA et al.",INST-035; INST-048; INST-068,Cybersecurity and Infrastructure Security Agency; Federal Bureau of Investigation; National Security Agency
+FBI | CISA | DC3,1,SRC-099,FBI | CISA | DC3,INST-035; INST-083; INST-048,Cybersecurity and Infrastructure Security Agency; Department of Defense Cyber Crime Center; Federal Bureau of Investigation
+Friedrich Naumann Foundation for Freedom,1,SRC-100,Friedrich Naumann Foundation for Freedom,INST-091,Friedrich Naumann Foundation for Freedom
+State Security Department of the Republic of Lithuania and Defence Intelligence and Security Service under the Ministry of National Defence of the Republic of Lithuania,1,SRC-101,State Security Department of Lithuania and Defence Intelligence and Security Service under the Ministry of National Defence of Lithuania,INST-062; INST-016,Defence Intelligence and Security Service under the Ministry of National Defence; State Security Department of Lithuania
+Media and Democracy Foundation,1,SRC-102,Media and Democracy Foundation,INST-094,Media and Democracy Foundation
+Modern Politics Foundation,1,SRC-103,Modern Politics Foundation,INST-090,Modern Politics Foundation
+Myth Detector (MDF),1,SRC-104,Myth Detector,INST-005,Media Development Foundation
+Supo,1,SRC-105,Supo,INST-096,Supo
+Center for European Policy Analysis (CEPA),1,SRC-106,Center for European Policy Analysis,INST-097,Center for European Policy Analysis
+NATO StratCom COE and Hybrid CoE,1,SRC-107,NATO StratCom COE and Hybrid CoE,INST-004; INST-001,European Centre of Excellence for Countering Hybrid Threats; NATO Strategic Communications Centre of Excellence
+Second Investigation Department under the Ministry of National Defence and State Security Department of the Republic of Lithuania,1,SRC-108,Second Investigation Department under the Ministry of National Defence and State Security Department of Lithuania,INST-064; INST-016,Second Investigation Department under the Ministry of National Defence; State Security Department of Lithuania
