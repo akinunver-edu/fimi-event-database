@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you reuse the dataset or the portal, please cite the release as described in the codebook."
+title: "The DE-CONSPIRATOR FIMI Attribution Event Dataset"
+type: dataset
+authors:
+  - name: "DE-CONSPIRATOR Consortium"
+version: "2.4.3"
+date-released: 2026-09-30
+license: CC-BY-4.0
+url: "https://deconspirator.eu/"
+abstract: "A public documentary record of institutional attributions of foreign information manipulation and interference. Release 2.4.3 contains 3,131 documentary rows representing 3,029 distinct attributed incidents, derived from 534 source documents. The record measures published attributions, not the underlying incidence or prevalence of FIMI."
+keywords:
+  - foreign information manipulation and interference
+  - FIMI
+  - attribution
+  - international security
+  - computational social science
+  - event data
+references:
+  - type: report
+    title: "The DE-CONSPIRATOR FIMI Attribution Event Dataset"
+    authors:
+      - family-names: "Ünver"
+        given-names: "Akın"
+      - family-names: "Eryiğit"
+        given-names: "Azade"
+    year: 2026
+    institution:
+      name: "Özyeğin University"
+    number: "D4.2"

@@ -1,0 +1,6 @@
+sheet,contents
+institutions,"The 97 canonical parent institutions with jurisdiction, type, rows and incidents. Join to the CSV on parent_institution_ids, exploded on the semicolon."
+source_identities,"The 108 published source identities with their parent institutions, jurisdiction and type. Join on source_identity_id."
+documents,"The 534 source documents with publishing identity, year, type, rows and incidents. Join on source_doc_id."
+aliases,"The 212 institution strings that extraction produced, with the source identity and parent institutions each resolves to. Join on institution_named."
+corrections,"The D4.2 correction register: 47 items, 42 closed and 5 open. The open items are conditions on use; codebook Section 7 states them."
